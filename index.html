@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G.C.E. A/L Chemistry - Past Papers Collection (2018-2025)</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+Sinhala:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-body: #f8fafc;
+            --bg-card: #ffffff;
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
+            --text-muted: #64748b;
+            --border-color: #e2e8f0;
+            --accent-blue: #2563eb;
+            --accent-emerald: #059669;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06);
+            --shadow-lg: 0 10px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.04);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Noto Sans Sinhala', 'Inter', sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-primary);
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Top Warning Banner */
+        .ai-banner {
+            background-color: #fef2f2;
+            border-bottom: 1px solid #fecaca;
+            color: #991b1b;
+            padding: 10px 20px;
+            text-align: center;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .ai-banner-sub {
+            background-color: #fffbe6;
+            border-bottom: 1px solid #ffe58f;
+            color: #d48806;
+            padding: 8px 20px;
+            text-align: center;
+            font-size: 0.88rem;
+            font-weight: 500;
+        }
+
+        header {
+            background-color: var(--bg-card);
+            border-bottom: 1px solid var(--border-color);
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .header-title {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #1e3a8a, #2563eb);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .header-subtitle {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .main-container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+            flex: 1;
+        }
+
+        .modules-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .module-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 35px 30px;
+            box-shadow: var(--shadow-md);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .module-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: #cbd5e1;
+        }
+
+        .card-electro::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 6px;
+            background: linear-gradient(to right, #2563eb, #3b82f6);
+        }
+
+        .card-industrial::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 6px;
+            background: linear-gradient(to right, #059669, #10b981);
+        }
+
+        .card-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+
+        .icon-electro {
+            background-color: #eff6ff;
+            color: #2563eb;
+        }
+
+        .icon-industrial {
+            background-color: #ecfdf5;
+            color: #059669;
+        }
+
+        .card-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 12px;
+        }
+
+        .card-desc {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            margin-bottom: 25px;
+            flex-grow: 1;
+        }
+
+        .badge-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 25px;
+        }
+
+        .badge {
+            background-color: #f1f5f9;
+            border: 1px solid #e2e8f0;
+            color: var(--text-muted);
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .btn-access {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 14px 24px;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: all 0.25s ease;
+            width: 100%;
+        }
+
+        .btn-electro {
+            background-color: #2563eb;
+            color: #ffffff;
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+        }
+
+        .btn-electro:hover {
+            background-color: #1d4ed8;
+            box-shadow: 0 6px 16px rgba(37, 99, 235, 0.35);
+        }
+
+        .btn-industrial {
+            background-color: #059669;
+            color: #ffffff;
+            box-shadow: 0 4px 12px rgba(5, 150, 105, 0.25);
+        }
+
+        .btn-industrial:hover {
+            background-color: #047857;
+            box-shadow: 0 6px 16px rgba(5, 150, 105, 0.35);
+        }
+
+        footer {
+            background-color: var(--bg-card);
+            border-top: 1px solid var(--border-color);
+            padding: 25px 20px;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-top: auto;
+        }
+
+        @media (max-width: 640px) {
+            .header-title {
+                font-size: 1.75rem;
+            }
+            .modules-grid {
+                grid-template-columns: 1fr;
+            }
+            .module-card {
+                padding: 25px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- TOP NOTICES -->
+    <div class="ai-banner">
+        ⚠️ PDF to web convert by AI model, AI Can mistake.
+    </div>
+    <div class="ai-banner-sub">
+        📌 රූපසටහන් 100% නිවැරදි නොවන බැවින් "🖼️ රූපය බලන්න" බොත්තම මගින් නිවැරදි ප්‍රශ්න පත්‍රයට අදාළ පිටුව බලාගත හැක.
+    </div>
+
+    <header>
+        <h1 class="header-title">G.C.E. A/L Chemistry Past Papers (2018-2025)</h1>
+        <p class="header-subtitle">උසස් පෙළ රසායන විද්‍යාව පසුගිය විභාග ප්‍රශ්න පත්‍ර එකතුව (සුදුසු පාඩම තෝරාගන්න)</p>
+    </header>
+
+    <div class="main-container">
+        <div class="modules-grid">
+
+            <!-- MODULE 1 -->
+            <div class="module-card card-electro">
+                <div>
+                    <div class="card-icon icon-electro">⚡</div>
+                    <h2 class="card-title">ඉලෙක්ට්‍රො රසායනය & ලිගන</h2>
+                    <p class="card-desc">2018 සිට 2025 දක්වා A/L විභාගවල විද්‍යුත් රසායනය, විද්‍යුත් විඡේදනය, ගැල්වානි කෝෂ, ඩැනියෙල් කෝෂ, ලිගන සහ d-ගොනුවේ සංකීර්ණ සංයෝග ආශ්‍රිත සියලුම ව්‍යුහගත/රචනා ප්‍රශ්න.</p>
+                    <div class="badge-list">
+                        <span class="badge">2018 - 2025</span>
+                        <span class="badge">Electrochemistry</span>
+                        <span class="badge">Complex Compounds</span>
+                        <span class="badge">100% Accurate Text</span>
+                    </div>
+                </div>
+                <a href="electro_and_ligands_2018_2025.html" class="btn-access btn-electro">
+                    ප්‍රශ්න බලන්න (View Questions) &rarr;
+                </a>
+            </div>
+
+            <!-- MODULE 2 -->
+            <div class="module-card card-industrial">
+                <div>
+                    <div class="card-icon icon-industrial">🏭</div>
+                    <h2 class="card-title">කර්මාන්ත & පරිසර රසායනය</h2>
+                    <p class="card-desc">2018 සිට 2025 දක්වා ඩව් ක්‍රමය (Mg), සොල්වේ ක්‍රමය (Na₂CO₃), ක්ලෝරයිඩ් ක්‍රමය (TiO₂), ස්පර්ශ ක්‍රමය (H₂SO₄), බහුඅවයවක, රබර්, ජෛව ඩීසල්, ඕසෝන් හා පරිසර දූෂණය පිළිබඳ ප්‍රශ්න.</p>
+                    <div class="badge-list">
+                        <span class="badge">2018 - 2025</span>
+                        <span class="badge">Industrial Chem</span>
+                        <span class="badge">Environmental Chem</span>
+                        <span class="badge">Polymers</span>
+                    </div>
+                </div>
+                <a href="industrial_chemistry_2018_2025.html" class="btn-access btn-industrial">
+                    ප්‍රශ්න බලන්න (View Questions) &rarr;
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>G.C.E. Advanced Level Chemistry Past Papers Collection (2018 - 2025)</p>
+        <p style="font-size:0.8rem; margin-top:5px; color:#94a3b8;">Hosted for GitHub Pages | Fully Mobile Responsive</p>
+    </footer>
+
+</body>
+</html>

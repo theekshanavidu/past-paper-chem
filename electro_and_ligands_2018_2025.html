@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G.C.E. A/L Chemistry - ඉලෙක්ට්‍රො රසායනය & ලිගන (2018-2025)</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+Sinhala:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- MathJax for chemical equations and formulas -->
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            svg: { fontCache: 'global' }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {
+            --bg-body: #f8fafc;
+            --bg-card: #ffffff;
+            --text-primary: #0f172a;
+            --text-secondary: #334155;
+            --text-muted: #64748b;
+            --border-color: #e2e8f0;
+            --accent-blue: #2563eb;
+            --accent-cyan: #0284c7;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.08);
+            --shadow-lg: 0 10px 20px -3px rgba(0,0,0,0.1);
+            --warning-bg: #fffbe6;
+            --warning-border: #ffe58f;
+            --warning-text: #d48806;
+            --danger-bg: #fef2f2;
+            --danger-border: #fecaca;
+            --danger-text: #991b1b;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Noto Sans Sinhala', 'Inter', sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-primary);
+            line-height: 1.7;
+            padding-bottom: 60px;
+        }
+
+        /* Top Warning Banners */
+        .ai-banner {
+            background-color: var(--danger-bg);
+            border-bottom: 1px solid var(--danger-border);
+            color: var(--danger-text);
+            padding: 10px 20px;
+            text-align: center;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .ai-banner-sub {
+            background-color: var(--warning-bg);
+            border-bottom: 1px solid var(--warning-border);
+            color: var(--warning-text);
+            padding: 9px 20px;
+            text-align: center;
+            font-size: 0.88rem;
+            font-weight: 500;
+        }
+
+        header {
+            background-color: var(--bg-card);
+            border-bottom: 1px solid var(--border-color);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 16px 0;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo-area h1 {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--accent-blue);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-area p {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .nav-btn {
+            background-color: #f1f5f9;
+            border: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            padding: 8px 16px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 0.88rem;
+            font-weight: 600;
+            transition: all 0.25s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .nav-btn:hover, .nav-btn.active {
+            background-color: var(--accent-blue);
+            border-color: var(--accent-blue);
+            color: #ffffff;
+            box-shadow: 0 2px 8px rgba(37, 99, 235, 0.25);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* Controls Section */
+        .controls-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .search-box {
+            position: relative;
+            margin-bottom: 16px;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 12px 20px 12px 45px;
+            background-color: #f8fafc;
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            color: var(--text-primary);
+            font-size: 0.95rem;
+            outline: none;
+            transition: border-color 0.25s;
+        }
+
+        .search-box input:focus {
+            border-color: var(--accent-blue);
+            background-color: #ffffff;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+
+        .search-box svg {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            fill: var(--text-muted);
+        }
+
+        .year-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .year-tab {
+            background-color: #f1f5f9;
+            border: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            padding: 6px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.88rem;
+            transition: all 0.2s ease;
+        }
+
+        .year-tab:hover {
+            background-color: #e2e8f0;
+            color: var(--text-primary);
+        }
+
+        .year-tab.active {
+            background-color: var(--accent-blue);
+            color: #ffffff;
+            border-color: var(--accent-blue);
+            box-shadow: 0 2px 6px rgba(37, 99, 235, 0.3);
+        }
+
+        /* Question Cards */
+        .question-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 35px;
+            box-shadow: var(--shadow-md);
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .question-card:hover {
+            box-shadow: var(--shadow-lg);
+        }
+
+        .question-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background-color: var(--accent-blue);
+        }
+
+        .q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid var(--border-color);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .q-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .year-badge {
+            background-color: #eff6ff;
+            border: 1px solid #bfdbfe;
+            color: var(--accent-blue);
+            padding: 3px 10px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 700;
+        }
+
+        .q-actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .action-btn {
+            background-color: #f8fafc;
+            border: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            padding: 6px 14px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: all 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .action-btn:hover {
+            background-color: #f1f5f9;
+            border-color: #cbd5e1;
+            color: var(--text-primary);
+        }
+
+        .part-block {
+            background-color: #f8fafc;
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 22px;
+            margin-top: 20px;
+        }
+
+        .part-header {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--accent-blue);
+            margin-bottom: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .marks-tag {
+            font-size: 0.82rem;
+            color: #b45309;
+            background-color: #fef3c7;
+            padding: 2px 8px;
+            border-radius: 4px;
+            border: 1px solid #fde68a;
+            font-weight: 600;
+        }
+
+        .sub-q {
+            margin-top: 12px;
+            padding-left: 15px;
+            border-left: 2px solid #cbd5e1;
+        }
+
+        .sub-q-title {
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 6px;
+        }
+
+        .note-box {
+            background-color: var(--warning-bg);
+            border-left: 3px solid #f59e0b;
+            padding: 10px 15px;
+            margin: 12px 0;
+            border-radius: 0 8px 8px 0;
+            font-size: 0.9rem;
+            color: var(--warning-text);
+            font-weight: 500;
+        }
+
+        .diagram-container {
+            margin: 20px 0;
+            text-align: center;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .diagram-container svg {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .table-custom {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 0.92rem;
+        }
+
+        .table-custom th, .table-custom td {
+            border: 1px solid var(--border-color);
+            padding: 10px 14px;
+            text-align: left;
+        }
+
+        .table-custom th {
+            background-color: #f1f5f9;
+            color: var(--text-primary);
+            font-weight: 700;
+        }
+
+        .table-custom tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+
+        /* Image Viewer Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(15, 23, 42, 0.85);
+            backdrop-filter: blur(6px);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            max-width: 92%;
+            max-height: 92vh;
+            border-radius: 8px;
+            box-shadow: var(--shadow-lg);
+            object-fit: contain;
+            background-color: #fff;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: #ffffff;
+            font-size: 32px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border-color);
+            background-color: var(--bg-card);
+            margin-top: 50px;
+        }
+
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .question-card {
+                padding: 20px;
+            }
+            .part-block {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- TOP NOTICES -->
+    <div class="ai-banner">
+        ⚠️ PDF to web convert by AI model, AI Can mistake.
+    </div>
+    <div class="ai-banner-sub">
+        📌 රූපසටහන් 100% නිවැරදි නොවන බැවින් "🖼️ රූපය බලන්න" බොත්තම මගින් නිවැරදි ප්‍රශ්න පත්‍රයට අදාළ පිටුව බලාගත හැක.
+    </div>
+
+    <header>
+        <div class="header-container">
+            <div class="logo-area">
+                <h1>⚡ ඉලෙක්ට්‍රො රසායනය & ලිගන (2018 - 2025)</h1>
+                <p>G.C.E. A/L Chemistry Past Paper Structured Questions Collection</p>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-btn">🏠 ප්‍රධාන පිටුව (Home)</a>
+                <a href="#" class="nav-btn active">⚡ ඉලෙක්ට්‍රො & ලිගන</a>
+                <a href="industrial_chemistry_2018_2025.html" class="nav-btn">🏭 කර්මාන්ත & පරිසරය</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="controls-card">
+            <div class="search-box">
+                <svg width="20" height="20" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+                <input type="text" id="searchInput" placeholder="ප්‍රශ්න සෙවීම (උදා: ගැල්වානි, IUPAC, ඩැනියෙල්, ඔක්සිකරණ)..." onkeyup="filterQuestions()">
+            </div>
+            <div class="year-tabs">
+                <button class="year-tab active" onclick="filterYear('all', this)">සියලුම වසර (All Years)</button>
+                <button class="year-tab" onclick="filterYear('2018', this)">2018</button>
+                <button class="year-tab" onclick="filterYear('2019', this)">2019</button>
+                <button class="year-tab" onclick="filterYear('2020', this)">2020</button>
+                <button class="year-tab" onclick="filterYear('2021', this)">2021</button>
+                <button class="year-tab" onclick="filterYear('2022', this)">2022</button>
+                <button class="year-tab" onclick="filterYear('2023', this)">2023</button>
+                <button class="year-tab" onclick="filterYear('2024', this)">2024</button>
+                <button class="year-tab" onclick="filterYear('2025', this)">2025</button>
+            </div>
+        </div>
+
+        <div id="questionsList">
+
+            <!-- 2018 QUESTION -->
+            <div class="question-card" data-year="2018">
+                <div class="q-header">
+                    <div class="q-title">
+                        <span class="year-badge">2018 A/L</span>
+                        <span>ප්‍රශ්නය 10 - AL/2018/02-S-II(B, C)</span>
+                    </div>
+                    <div class="q-actions">
+                        <button class="action-btn" onclick="openModal('ඉලෙක්ට්‍රො & ලිගන/2018-al-chemistry-past-paper-24b78f-25.jpg')">🖼️ රූපය බලන්න (View Image)</button>
+                    </div>
+                </div>
+
+                <!-- PART A -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(a) සංකීර්ණ සංයෝග (Complex Chemistry & Ligands)</span>
+                        <span class="marks-tag">ලකුණු 7.5 යි</span>
+                    </div>
+                    <p>$\mathbf{A}$ හා $\mathbf{B}$ යනු අෂ්ටතලීය ජ්‍යාමිතියක් ඇති සංකීර්ණ අයන (එනම්, ලෝහ අයනය හා එයට සංගත වී ඇති ලිගන) වේ. ඒවාට එකම පරමාණුක සංයුතිය වන $\text{MnC}_5\text{H}_9\text{N}_6$ ඇත. එක් එක් සංකීර්ණ අයනයෙහි ලිගන වර්ග දෙකක් ලෝහ අයනයට සංගත වී ඇත. $\mathbf{A}$ අඩංගු ජලීය ද්‍රාවණයක් පොටෑසියම් ලවණයක් සමග පිරියම් කළ විට $\mathbf{C}$ සංගත සංයෝගය සෑදෙයි. ජලීය ද්‍රාවණයේ දී $\mathbf{C}$ මගින් අයන හතරක් ලැබේ. $\mathbf{B}$ අඩංගු ජලීය ද්‍රාවණයක් පොටෑසියම් ලවණයක් සමග පිරියම් කළ විට $\mathbf{D}$ සංගත සංයෝගය සෑදෙයි. ජලීය ද්‍රාවණයේ දී $\mathbf{D}$ මගින් අයන තුනක් ලැබේ. $\mathbf{C}$ හා $\mathbf{D}$ දෙකටම අෂ්ටතලීය ජ්‍යාමිතියක් ඇත.</p>
+                    <div class="note-box">(සැලකිය යුතුයි: පොටෑසියම් ලවණය සමග පිරියම් කළ විට $\mathbf{A}$ හා $\mathbf{B}$ හි ඇති මැංගනීස් හි ඔක්සිකරණ අවස්ථාව වෙනස් නොවේ.)</div>
+
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) $\mathbf{A}$ හා $\mathbf{B}$ හි මැංගනීස්වලට සංගත වී ඇති ලිගන හඳුනාගන්න.</div>
+                        <div class="sub-q-title">(ii) $\mathbf{A, B, C}$ හා $\mathbf{D}$ හි ව්‍යුහ දෙන්න.</div>
+                        <div class="sub-q-title">(iii) $\mathbf{A}$ හා $\mathbf{B}$ හි මැංගනීස් අයනයන්හි ඉලෙක්ට්‍රොනික වින්‍යාසයන් ලියන්න.</div>
+                        <div class="sub-q-title">(iv) $\mathbf{C}$ හා $\mathbf{D}$ හි IUPAC නම් ලියන්න.</div>
+                    </div>
+                </div>
+
+                <!-- PART B -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(b) විද්‍යුත් රසායනය (Electrochemistry)</span>
+                        <span class="marks-tag">ලකුණු 7.5 යි</span>
+                    </div>
+                    
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) I. $\text{Ag(s)} \mid \text{AgCl(s)} \mid \text{Cl}^-(\text{aq})$ ඉලෙක්ට්‍රෝඩයට අදාළ ඔක්සිකරණ අර්ධ ප්‍රතික්‍රියාව ලියන්න.</div>
+                        <div class="sub-q-title">II. $\text{Ag(s)} \mid \text{AgCl(s)} \mid \text{Cl}^-(\text{aq})$ හි ඉලෙක්ට්‍රෝඩ විභවය ද්‍රාවණයේහි $\text{Ag}^+$ සාන්ද්‍රණය මත රඳාපවතින්නේ දැයි සඳහන් කරන්න. ඔබගේ පිළිතුර පැහැදිලි කරන්න.</div>
+                    </div>
+
+                    <div class="sub-q">
+                        <div class="sub-q-title">(ii) පහත ප්‍රතික්‍රියාව සලකන්න.</div>
+                        <p>$$\text{Fe(s)} + 2\text{H}^+(\text{aq}) + \frac{1}{2}\text{O}_2(\text{g}) \rightarrow \text{Fe}^{2+}(\text{aq}) + \text{H}_2\text{O}(\text{l})$$</p>
+                        <p>I. ඉහත ප්‍රතික්‍රියාවට අදාළ ඔක්සිකරණ හා ඔක්සිහරණ අර්ධ ප්‍රතික්‍රියා ලියන්න.</p>
+                        <p>II. ඉහත ප්‍රතික්‍රියාව විද්‍යුත් රසායනික කෝෂයක කෝෂ ප්‍රතික්‍රියාව බව දී ඇත්නම් එම කෝෂයෙහි සම්මත විද්‍යුත් ගාමක බලය නිර්ණය කරන්න.</p>
+                        <p>$$E^\circ_{\text{Fe}^{2+}(\text{aq})/\text{Fe(s)}} = -0.44\text{ V}, \quad E^\circ_{\text{H}^+(\text{aq})/\text{O}_2(\text{g})/\text{H}_2\text{O}(\text{l})} = 1.23\text{ V}$$</p>
+                    </div>
+
+                    <div class="sub-q">
+                        <div class="sub-q-title">(iii) රූපයේ දැක්වෙන පරිදි $0.10\text{ mol dm}^{-3}\ \text{CaBr}_2$ ජලීය ද්‍රාවණයක $100.00\text{ cm}^3$ තුළින් $100\text{ mA}$ වූ නියත ධාරාවක් යවන ලදී. පද්ධතියේ උෂ්ණත්වය $25\text{ }^\circ\text{C}$ හි පවත්වා ගන්නා ලදී.</div>
+                        
+                        <!-- Diagram SVG -->
+                        <div class="diagram-container">
+                            <svg width="320" height="200" viewBox="0 0 320 200">
+                                <rect x="80" y="80" width="160" height="100" fill="none" stroke="#2563eb" stroke-width="2"/>
+                                <path d="M 70 110 L 250 110" stroke="#0284c7" stroke-width="1" stroke-dasharray="4,4"/>
+                                <rect x="110" y="70" width="16" height="80" fill="#94a3b8" stroke="#334155"/>
+                                <rect x="194" y="70" width="16" height="80" fill="#94a3b8" stroke="#334155"/>
+                                <text x="118" y="125" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">Pt</text>
+                                <text x="202" y="125" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">Pt</text>
+                                <!-- Wires -->
+                                <path d="M 118 70 L 118 30 L 150 30" stroke="#0f172a" stroke-width="2" fill="none"/>
+                                <path d="M 202 70 L 202 30 L 170 30" stroke="#0f172a" stroke-width="2" fill="none"/>
+                                <!-- Battery symbol -->
+                                <line x1="150" y1="15" x2="150" y2="45" stroke="#0f172a" stroke-width="2"/>
+                                <line x1="170" y1="22" x2="170" y2="38" stroke="#0f172a" stroke-width="3"/>
+                                <text x="145" y="12" fill="#2563eb" font-size="12" font-weight="bold">+</text>
+                                <text x="173" y="12" fill="#2563eb" font-size="12" font-weight="bold">-</text>
+                                <text x="160" y="170" fill="#0f172a" font-size="13" font-weight="bold" text-anchor="middle">Ca²⁺(aq)  Br⁻(aq)</text>
+                            </svg>
+                        </div>
+
+                        <p>I. ඉලෙක්ට්‍රෝඩවල සිදු වන ඔක්සිකරණ සහ ඔක්සිහරණ ප්‍රතික්‍රියා ලියන්න.</p>
+                        <p>II. $\text{Ca(OH)}_2(\text{s})$ අවක්ෂේප වීම ආරම්භ වීමට ගත වන කාලය ගණනය කරන්න.</p>
+                        <p>$25\text{ }^\circ\text{C}$ දී $\text{Ca(OH)}_2$ හි ද්‍රව්‍යතා ගුණිතය $1.0 \times 10^{-5}\text{ mol}^3\text{ dm}^{-9}$ වේ. ජලයෙහි අයනීකරණය නොසලකා හරින්න. ජලීය කලාපයෙහි පරිමාව නියතව පවතින බව උපකල්පනය කරන්න.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2019 QUESTION -->
+            <div class="question-card" data-year="2019">
+                <div class="q-header">
+                    <div class="q-title">
+                        <span class="year-badge">2019 A/L</span>
+                        <span>ප්‍රශ්නය 07 - AL/2019/02-S-II(B, C)(NEW)</span>
+                    </div>
+                    <div class="q-actions">
+                        <button class="action-btn" onclick="openModal('ඉලෙක්ට්‍රො & ලිගන/2019-al-chemistry-past-paper-55f421-21.jpg')">🖼️ රූපය බලන්න (View Image)</button>
+                    </div>
+                </div>
+
+                <!-- PART A -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(a) විද්‍යුත් විඡේදනය සහ සාපේක්ෂ පරමාණුක ස්කන්ධය</span>
+                        <span class="marks-tag">ලකුණු 75 යි</span>
+                    </div>
+                    <p>$\mathbf{M}$ ලෝහයේ සාපේක්ෂ පරමාණුක ස්කන්ධය සෙවීම සඳහා රූපයෙහි දක්වා ඇති ඇටවුම භාවිත කරන ලදී. නියත ධාරාවක් භාවිතයෙන් මිනිත්තු 10 ක කාලයක් තුළ විද්‍යුත් විඡේදනය සිදු කරන ලදී. මෙම කාල පරාසය තුළදී $\mathbf{A}$ කෝෂයේ කැතෝඩයෙහි $31.75\text{ mg}$ ස්කන්ධය වැඩිවීමක් සිදු වූ අතර, $\mathbf{B}$ කෝෂයේ කැතෝඩයෙහි $147.60\text{ mg}$ ස්කන්ධය වැඩිවීමක් සිදු විය. ($\mathbf{A}$ කෝෂය සහ $\mathbf{B}$ වල ජලය විද්‍යුත් විඡේදනය වීමක් සිදු නොවන බව උපකල්පනය කරන්න.)</p>
+
+                    <!-- Series Electrolysis Diagram -->
+                    <div class="diagram-container">
+                        <svg width="340" height="180" viewBox="0 0 340 180">
+                            <!-- Cell A -->
+                            <rect x="30" y="80" width="120" height="80" fill="none" stroke="#2563eb" stroke-width="2"/>
+                            <rect x="50" y="70" width="12" height="70" fill="#b45309" stroke="#334155"/>
+                            <rect x="110" y="70" width="12" height="70" fill="#94a3b8" stroke="#334155"/>
+                            <text x="56" y="65" fill="#2563eb" font-size="11" font-weight="bold" text-anchor="middle">① Cu</text>
+                            <text x="116" y="65" fill="#2563eb" font-size="11" font-weight="bold" text-anchor="middle">②</text>
+                            <text x="90" y="145" fill="#0f172a" font-size="11" font-weight="bold" text-anchor="middle">ජලීය CuSO₄</text>
+                            <text x="25" y="115" fill="#2563eb" font-size="12" font-weight="bold">A කෝෂය</text>
+
+                            <!-- Cell B -->
+                            <rect x="190" y="80" width="120" height="80" fill="none" stroke="#2563eb" stroke-width="2"/>
+                            <rect x="210" y="70" width="12" height="70" fill="#94a3b8" stroke="#334155"/>
+                            <rect x="270" y="70" width="12" height="70" fill="#cbd5e1" stroke="#334155"/>
+                            <text x="216" y="65" fill="#2563eb" font-size="11" font-weight="bold" text-anchor="middle">③</text>
+                            <text x="276" y="65" fill="#2563eb" font-size="11" font-weight="bold" text-anchor="middle">④ M</text>
+                            <text x="250" y="145" fill="#0f172a" font-size="11" font-weight="bold" text-anchor="middle">ජලීය M₂(SO₄)₃</text>
+                            <text x="315" y="115" fill="#2563eb" font-size="12" font-weight="bold">B කෝෂය</text>
+
+                            <!-- Connections -->
+                            <path d="M 56 70 L 56 30 L 140 30" stroke="#0f172a" stroke-width="2" fill="none"/>
+                            <path d="M 116 70 L 116 50 L 216 50 L 216 70" stroke="#0f172a" stroke-width="2" fill="none"/>
+                            <path d="M 276 70 L 276 30 L 200 30" stroke="#0f172a" stroke-width="2" fill="none"/>
+
+                            <circle cx="170" cy="30" r="14" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+                            <text x="170" y="34" fill="#2563eb" font-size="10" font-weight="bold" text-anchor="middle">A-meter</text>
+                            <text x="170" y="12" fill="#0f172a" font-size="11" font-weight="bold" text-anchor="middle">නියත ධාරා සැපයුම</text>
+                        </svg>
+                    </div>
+
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) $\mathbf{A}$ සහ $\mathbf{B}$ එක් එක් කෝෂයේ ඇනෝඩය සහ කැතෝඩය (1, 2, 3, 4 අංක අනුසාරයෙන්) හඳුනාගන්න.</div>
+                        <div class="sub-q-title">(ii) එක් එක් කෝෂයේ එක් එක් ඉලෙක්ට්‍රෝඩයෙහි සිදුවන අර්ධ ප්‍රතික්‍රියාව ලියා දක්වන්න.</div>
+                        <div class="sub-q-title">(iii) විද්‍යුත් විඡේදනය සඳහා භාවිත කරන ලද නියත ධාරාව ගණනය කරන්න.</div>
+                        <div class="sub-q-title">(iv) $\mathbf{M}$ ලෝහයෙහි සාපේක්ෂ පරමාණුක ස්කන්ධය ගණනය කරන්න.</div>
+                    </div>
+                </div>
+
+                <!-- PART B -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(b) සංකීර්ණ සංයෝග සහ d-ගොනුවේ ලෝහ</span>
+                        <span class="marks-tag">ලකුණු 75 යි</span>
+                    </div>
+                    <p>(i) $\mathbf{A, B}$ හා $\mathbf{C}$ සංගත සංයෝග වේ. ඒවාට අෂ්ටතලීය ජ්‍යාමිතියක් ඇත. එක් එක් සංයෝගයෙහි ලිගන වර්ග දෙකක් ලෝහ අයනයට සංගත වී ඇත. සංයෝගවල අණුක సూත්‍ර වනුයේ (පිළිවෙළින් හෝවේ):</p>
+                    <p>$$\text{NiCl}_2\text{H}_{12}\text{N}_4, \quad \text{NiI}_2\text{H}_{16}\text{N}_4\text{O}_2, \quad \text{NiCl}_2\text{H}_{15}\text{N}_3\text{O}_3$$</p>
+                    <p>සංයෝගවල ජලීය ද්‍රාවණ $\text{Pb(CH}_3\text{COO)}_2(\text{aq})$ සමග පිරියම් කළ විට ලැබුණු නිරීක්ෂණ පහත දී ඇත.</p>
+
+                    <table class="table-custom">
+                        <thead>
+                            <tr>
+                                <th>සංයෝගය</th>
+                                <th>$\text{Pb(CH}_3\text{COO)}_2(\text{aq})$ සමග නිරීක්ෂණය</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>A</strong></td>
+                                <td>උණු ජලයෙහි ද්‍රවණය වන සුදු පැහැති අවක්ෂේපයක්</td>
+                            </tr>
+                            <tr>
+                                <td><strong>B</strong></td>
+                                <td>අවක්ෂේපයක් නොමැත</td>
+                            </tr>
+                            <tr>
+                                <td><strong>C</strong></td>
+                                <td>උණු ජලයෙහි ද්‍රවණය වන කහ පැහැති අවක්ෂේපයක්</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="sub-q">
+                        <div class="sub-q-title">I. $\mathbf{A, B}$ සහ $\mathbf{C}$ හි ව්‍යුහ දෙන්න.</div>
+                        <div class="sub-q-title">II. $\text{Pb(CH}_3\text{COO)}_2(\text{aq})$ සමග සංයෝග පිරියම් කළ විට ලැබෙන අවක්ෂේපවල රසායනික సూත්‍ර ලියන්න. <span class="note-box" style="display:inline-block; padding:2px 8px; margin:0;">(සැලකිය යුතුයි: සංයෝගය හා ප්‍රතිකාරකය සඳහන් කරන්න)</span></div>
+                        <div class="sub-q-title">III. ඉහත දී ඇති සංයෝගවල ලෝහ අයනය හා සංගත වී නොමැති ඇනායනයක්/ඇනායන තිබේ නම්, එම එක් එක් ඇනායනය හඳුනාගැනීම සඳහා රසායනික පරීක්ෂාවක් බැගින් නිරීක්ෂණය ද සමග සඳහන් කරන්න.</div>
+                    </div>
+
+                    <p style="margin-top: 15px;">(ii) $\mathbf{M}$ ආන්තරික ලෝහය ජලීය මාධ්‍යයේ දී වර්ණවත් $\mathbf{P}$ සංකීර්ණ අයනය සාදයි. එයට $[\text{M(H}_2\text{O)}_n]^{m+}$ සාමාන්‍ය රසායනික సూත්‍රය ඇත. එය පහත දී ඇති ප්‍රතික්‍රියාවලට භාජනය වේ.</p>
+
+                    <div class="diagram-container">
+                        <p style="color: var(--accent-blue); font-weight:bold;">P (ජලීය NH₃) $\rightarrow$ Q (කොළ පැහැති අවක්ෂේපය) $\xrightarrow{\text{වැඩිපුර } \text{NH}_3}$ S (තද නිල් පැහැති ද්‍රාවණය)</p>
+                        <p style="color: #b45309; margin-top: 8px; font-weight:bold;">P (සාන්ද්‍ර HCl) $\rightarrow$ R (කහ පැහැති ද්‍රාවණය)</p>
+                    </div>
+
+                    <div class="sub-q">
+                        <div class="sub-q-title">I. $\mathbf{M}$ ලෝහය හඳුනාගන්න. $\mathbf{P}$ සංකීර්ණ අයනයේ $\mathbf{M}$ හි ඔක්සිකරණ අවස්ථාව දෙන්න.</div>
+                        <div class="sub-q-title">II. $\mathbf{P}$ සංකීර්ණ අයනයෙහි $\mathbf{M}$ හි ඉලෙක්ට්‍රොනික වින්‍යාසය දෙන්න.</div>
+                        <div class="sub-q-title">III. $n$ හා $m$ හි අගයන් දෙන්න.</div>
+                        <div class="sub-q-title">IV. $\mathbf{P}$ හි ජ්‍යාමිතිය දෙන්න.</div>
+                        <div class="sub-q-title">V. $\mathbf{Q, R}$ සහ $\mathbf{S}$ හි ව්‍යුහ දෙන්න.</div>
+                        <div class="sub-q-title">VI. $\mathbf{P, R}$ සහ $\mathbf{S}$ සංකීර්ණ අයනයන්හි IUPAC නම් දෙන්න.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2020 QUESTION -->
+            <div class="question-card" data-year="2020">
+                <div class="q-header">
+                    <div class="q-title">
+                        <span class="year-badge">2020 A/L</span>
+                        <span>ප්‍රශ්නය 07 - AL/2020/02-S-II(B, C)(NEW)</span>
+                    </div>
+                    <div class="q-actions">
+                        <button class="action-btn" onclick="openModal('ඉලෙක්ට්‍රො & ලිගන/2020-al-chemistry-past-paper-254d7e-21.jpg')">🖼️ රූපය බලන්න (View Image)</button>
+                    </div>
+                </div>
+
+                <!-- PART A -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(a) විද්‍යුත් විඡේදී සහ ගැල්වානි කෝෂ</span>
+                        <span class="marks-tag">ලකුණු 75 යි</span>
+                    </div>
+                    <p>(i) විද්‍යුත් විඡේදී හා ගැල්වානි කෝෂවල ගුණ සංසන්දනය කිරීම සඳහා පහත වගුව පිටපත් කර දී ඇති පද යොදා සම්පූර්ණ කරන්න.</p>
+                    <div class="note-box">පද: ඇනෝඩය, කැතෝඩය, ධන, සෘණ, ස්වයංසිද්ධ, ස්වයංසිද්ධ නොවන</div>
+
+                    <table class="table-custom">
+                        <thead>
+                            <tr>
+                                <th>ලක්ෂණය</th>
+                                <th>විද්‍යුත් විඡේදී කෝෂය</th>
+                                <th>ගැල්වානි කෝෂය</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>A. ඔක්සිකරණ අර්ධ ප්‍රතික්‍රියාව සිදු වන්නේ</td>
+                                <td>........................</td>
+                                <td>........................</td>
+                            </tr>
+                            <tr>
+                                <td>B. ඔක්සිහරණ අර්ධ ප්‍රතික්‍රියාව සිදු වන්නේ</td>
+                                <td>........................</td>
+                                <td>........................</td>
+                            </tr>
+                            <tr>
+                                <td>C. $E^\circ_{\text{cell}}$ හි ලකුණ</td>
+                                <td>........................</td>
+                                <td>........................</td>
+                            </tr>
+                            <tr>
+                                <td>D. ඉලෙක්ට්‍රෝන ගලා යන්නේ</td>
+                                <td>...... සිට ...... දක්වා</td>
+                                <td>...... සිට ...... දක්වා</td>
+                            </tr>
+                            <tr>
+                                <td>E. කෝෂ ප්‍රතික්‍රියාවෙහි ස්වයංසිද්ධතාවය</td>
+                                <td>........................</td>
+                                <td>........................</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <p style="margin-top: 15px;">(ii) පහත දැක්වෙන පරිදි $300\text{ K}$ දී $\text{Zn(s)}$ ඇනෝඩයක්, හාස්මික ජලීය විද්‍යුත් විඡේදයක් හා වාතයේ ඇති $\text{O}_2(\text{g})$ වායුව ලබාගැනීමට උපකාරී වන සඡිවී $\text{Pt}$ කැතෝඩයක් භාවිතයෙන් විද්‍යුත් රසායනික කෝෂයක් ගොඩනගන ලදී. කෝෂය ක්‍රියාත්මක වනවිට $\text{ZnO(s)}$ සෑදෙයි.</p>
+                    <p>$$E^\circ_{\text{ZnO(s)}|\text{Zn(s)}|\text{OH}^-(\text{aq})} = -1.31\text{ V} \quad \text{සහ} \quad E^\circ_{\text{O}_2(\text{g})|\text{OH}^-(\text{aq})} = +0.34\text{ V}$$</p>
+                    <p>$\text{Zn} = 65\text{ g mol}^{-1}, \text{O} = 16\text{ g mol}^{-1}$ සහ $1\text{ F} = 96,500\text{ C}$ බව දී ඇත.</p>
+
+                    <div class="sub-q">
+                        <div class="sub-q-title">I. ඇනෝඩය හා කැතෝඩය මත සිදුවන අර්ධ ප්‍රතික්‍රියා ලියා දක්වන්න.</div>
+                        <div class="sub-q-title">II. සම්පූර්ණ කෝෂ ප්‍රතික්‍රියාව ලියා දක්වන්න.</div>
+                        <div class="sub-q-title">III. $300\text{ K}$ දී කෝෂයේ විභවය $E^\circ_{\text{cell}}$ ගණනය කරන්න.</div>
+                        <div class="sub-q-title">IV. ඉලෙක්ට්‍රෝඩ අතර $\text{OH}^-(\text{aq})$ හි ගමන් මගෙහි දිශාව සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">V. $300\text{ K}$ දී කෝෂය $800\text{ s}$ කාලයක් තුළ ක්‍රියාත්මක වනවිටදී $\text{O}_2(\text{g})\ 2\text{ mol}$ වැය වේ.</div>
+                        <p style="padding-left: 20px;">A. කෝෂය හරහා ගමන් කරන ඉලෙක්ට්‍රෝන මවුල සංඛ්‍යාව ගණනය කරන්න.</p>
+                        <p style="padding-left: 20px;">B. සෑදෙන $\text{ZnO(s)}$ හි ස්කන්ධය ගණනය කරන්න.</p>
+                        <p style="padding-left: 20px;">C. කෝෂය තුළින් ගමන් කරන ධාරාව ගණනය කරන්න.</p>
+                    </div>
+                </div>
+
+                <!-- PART B -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(b) 3d ආන්තරික මූලද්‍රව්‍ය සහ සංකීර්ණ රසායනය</span>
+                        <span class="marks-tag">ලකුණු 75 යි</span>
+                    </div>
+                    <p>$\text{M(NO}_3)_n$ ලවණය ආසුත ජලයේ දියකළවිට $\mathbf{P}$ නම් වර්ණවත් සංකීර්ණ අයනය සෑදේ. $\mathbf{M}$, $3d$ ගොනුවට අයත් ආන්තරික මූලද්‍රව්‍යයකි. $\mathbf{P}$ පහත දැක්වෙන ප්‍රතික්‍රියාවලට භාජනය වේ.</p>
+
+                    <div class="diagram-container">
+                        <p style="color: var(--accent-blue); font-weight:bold;">P + ජලීය NH₃ $\rightarrow$ Q (නිල් පැහැති අවක්ෂේපය) $\xrightarrow{\text{වැඩිපුර NH}_3}$ R (තද පැහැති ද්‍රාවණය)</p>
+                        <p style="color: #b45309; margin-top:6px; font-weight:bold;">P + සාන්ද්‍ර HCl $\rightarrow$ S (කහ පැහැති ද්‍රාවණය)</p>
+                        <p style="color: #059669; margin-top:6px; font-weight:bold;">P + U $\rightarrow$ T (රතු හුරු දුඹුරු අවක්ෂේපය)</p>
+                    </div>
+                    <p>$\mathbf{T}$ සහ $\mathbf{U}$ මූලද්‍රව්‍ය හතරක් බැගින් අඩංගු සංයෝග වේ. $\mathbf{P, R}$ සහ $\mathbf{S}$ සංකීර්ණ අයන වේ.</p>
+
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) $\mathbf{M}$ ලෝහය හඳුනාගන්න. $\mathbf{P}$ සංකීර්ණ අයනයේ $\mathbf{M}$ වල ඔක්සිකරණ අවස්ථාව දෙන්න.</div>
+                        <div class="sub-q-title">(ii) $\text{M(NO}_3)_n$ හි $n$ වල අගය දෙන්න.</div>
+                        <div class="sub-q-title">(iii) $\mathbf{P}$ සංකීර්ණ අයනයේ $\mathbf{M}$ වල සම්පූර්ණ ඉලෙක්ට්‍රොනික වින්‍යාසය ලියන්න.</div>
+                        <div class="sub-q-title">(iv) $\mathbf{P, Q, R, S, T}$ සහ $\mathbf{U}$ වල රසායනික సూත්‍ර ලියන්න.</div>
+                        <div class="sub-q-title">(v) $\mathbf{P, R, S, T}$ සහ $\mathbf{U}$ වල IUPAC නම් ලියන්න.</div>
+                        <div class="sub-q-title">(vi) $\mathbf{P}$ වල වර්ණය කුමක්ද?</div>
+                        <div class="sub-q-title">(vii) පහත I හා II හිදී ඔබ බලාපොරොත්තු වන නිරීක්ෂණ මොනවාද?</div>
+                        <p style="padding-left:20px;">I. කාමර උෂ්ණත්වයේදී $\mathbf{P}$ අඩංගු ආම්ලික ද්‍රාවණයකට $\text{H}_2\text{S}$ වායුව යැවූ විට</p>
+                        <p style="padding-left:20px;">II. I න් ලැබෙන මිශ්‍රණයේ ද්‍රවණය වී ඇති $\text{H}_2\text{S}$ ඉවත් කිරීමෙන් පසු තනුක $\text{HNO}_3$ සමග රත්කළ විට</p>
+                        <div class="sub-q-title">(viii) ජලීය ද්‍රාවණයක පවතින $\text{M}^{n+}$ වල සාන්ද්‍රණය නිර්ණය කිරීමට ක්‍රමවේදයක් පහත දැක්වෙන රසායනික ද්‍රව්‍ය උපයෝගී කරගනිමින්, තුලිත රසායනික සමීකරණ ආධාරයෙන් කෙටියෙන් විස්තර කරන්න.</div>
+                        <p style="padding-left:20px; color:var(--accent-blue); font-weight:bold;">$\text{KI}, \text{Na}_2\text{S}_2\text{O}_3$ සහ පිෂ්ටය</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2021 QUESTION -->
+            <div class="question-card" data-year="2021">
+                <div class="q-header">
+                    <div class="q-title">
+                        <span class="year-badge">2021 A/L</span>
+                        <span>ප්‍රශ්නය 07 - AL/2021(2022)/02/S-II(B, C)</span>
+                    </div>
+                    <div class="q-actions">
+                        <button class="action-btn" onclick="openModal('ඉලෙක්ට්‍රො & ලිගන/2021-al-chemistry-past-paper-16ef16-20.jpg')">🖼️ රූපය බලන්න (View Image)</button>
+                    </div>
+                </div>
+
+                <!-- PART A -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(a) ලෝහවල ඔක්සිහාරක ශක්‍යතාව සහ විද්‍යුත් රසායනික කෝෂ</span>
+                        <span class="marks-tag">ලකුණු 75 යි</span>
+                    </div>
+                    <p>ඔබට $\mathbf{L, M, N}$ යන ලෝහ කූරු තුන ද $\text{L}^{2+}(1.0\text{ mol dm}^{-3})$, $\text{M}^{2+}(1.0\text{ mol dm}^{-3})$, $\text{N}^{2+}(1.0\text{ mol dm}^{-3})$ යන ද්‍රාවණ තුන ද සපයා ඇත. $\mathbf{N}$ ලෝහය $\text{M}^{2+}$ අයන ද්‍රාවණයේ ගිල් වූ විට $\text{M}^{2+}$, $\mathbf{M}$ බවට ඔක්සිහරණය වන අතර, $\mathbf{N, L}^{2+}$ අයන ද්‍රාවණයේ ගිල් වූ විට $\text{L}^{2+}$, $\mathbf{L}$ බවට ඔක්සිහරණය නොවේ.</p>
+
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) හේතු දක්වමින්, $\mathbf{L, M}$ සහ $\mathbf{N}$ යන ලෝහ තුන, ඒවායේ ඔක්සිහාරක හැකියාව වැඩිවන පිළිවෙළට සකසන්න.</div>
+                        <div class="sub-q-title">(ii) $\text{L}^{2+}(\text{aq})/\text{L(s)}$ ඉලෙක්ට්‍රෝඩය හා අනෙක් ඉලෙක්ට්‍රෝඩ දෙකෙන් එක් එක් ඉලෙක්ට්‍රෝඩය භාවිත කර සාදන ලද විද්‍යුත් රසායනික කෝෂ දෙකෙහි විද්‍යුත් ගාමක බලයන් $+0.30\text{ V}$ සහ $+1.10\text{ V}$ වේ. මෙම තොරතුරු හා ඉහත (i) සඳහා ඔබගේ පිළිතුරු භාවිතයෙන් $E^\circ_{\text{M}^{2+}(\text{aq})/\text{M(s)}}$ සහ $E^\circ_{\text{N}^{2+}(\text{aq})/\text{N(s)}}$ ගණනය කරන්න. ($E^\circ_{\text{L}^{2+}(\text{aq})/\text{L(s)}} = -0.80\text{ V}$)</div>
+                        <div class="sub-q-title">(iii) ඔබට පහත සඳහන් සැකසුම සපයා ඇති අතර එහි $\mathbf{L}$ සහ $\mathbf{N}$ ලෝහ කූරු දෙක අතර විභවමානයක් ($\mathbf{P}$) සම්බන්ධ කර ඇත.</div>
+
+                        <!-- Diagram SVG -->
+                        <div class="diagram-container">
+                            <svg width="360" height="150" viewBox="0 0 360 150">
+                                <!-- Cell 1 -->
+                                <rect x="30" y="60" width="70" height="70" stroke="#2563eb" fill="none" stroke-width="2"/>
+                                <rect x="120" y="60" width="70" height="70" stroke="#2563eb" fill="none" stroke-width="2"/>
+                                <!-- Cell 2 -->
+                                <rect x="195" y="60" width="70" height="70" stroke="#2563eb" fill="none" stroke-width="2"/>
+                                <rect x="285" y="60" width="70" height="70" stroke="#2563eb" fill="none" stroke-width="2"/>
+                                
+                                <!-- Electrodes -->
+                                <rect x="40" y="45" width="10" height="65" fill="#cbd5e1" stroke="#334155"/>
+                                <rect x="140" y="45" width="10" height="65" fill="#94a3b8" stroke="#334155"/>
+                                <rect x="215" y="45" width="10" height="65" fill="#94a3b8" stroke="#334155"/>
+                                <rect x="330" y="45" width="10" height="65" fill="#cbd5e1" stroke="#334155"/>
+
+                                <text x="45" y="35" fill="#2563eb" font-size="12" font-weight="bold" text-anchor="middle">L</text>
+                                <text x="145" y="35" fill="#2563eb" font-size="12" font-weight="bold" text-anchor="middle">M</text>
+                                <text x="220" y="35" fill="#2563eb" font-size="12" font-weight="bold" text-anchor="middle">M</text>
+                                <text x="335" y="35" fill="#2563eb" font-size="12" font-weight="bold" text-anchor="middle">N</text>
+
+                                <text x="65" y="142" fill="#0f172a" font-size="10" font-weight="bold" text-anchor="middle">Ⓐ L²⁺</text>
+                                <text x="155" y="142" fill="#0f172a" font-size="10" font-weight="bold" text-anchor="middle">Ⓑ M²⁺</text>
+                                <text x="230" y="142" fill="#0f172a" font-size="10" font-weight="bold" text-anchor="middle">Ⓒ M²⁺</text>
+                                <text x="320" y="142" fill="#0f172a" font-size="10" font-weight="bold" text-anchor="middle">Ⓓ N²⁺</text>
+
+                                <!-- Voltmeter P -->
+                                <circle cx="187" cy="18" r="12" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+                                <text x="187" y="22" fill="#2563eb" font-size="12" font-weight="bold" text-anchor="middle">P</text>
+                                <path d="M 45 45 L 45 18 L 175 18" stroke="#0f172a" stroke-width="1.5" fill="none"/>
+                                <path d="M 335 45 L 335 18 L 199 18" stroke="#0f172a" stroke-width="1.5" fill="none"/>
+                            </svg>
+                        </div>
+
+                        <p>I. විභවමානයේ පාඨාංකය ගණනය කරන්න.</p>
+                        <p>II. විභවමානය ඉවත් කර $\mathbf{L}$ හා $\mathbf{N}$ සන්නායකයක් මගින් සම්බන්ධ කළ විට Ⓐ, Ⓑ, Ⓒ සහ Ⓓ යන එක් එක් ඉලෙක්ට්‍රෝඩයේ සිදුවන ඉලෙක්ට්‍රෝඩ ප්‍රතික්‍රියා වෙන් වෙන්ව ලියා දක්වන්න.</p>
+                    </div>
+                </div>
+
+                <!-- PART B -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(b) මැංගනීස් (Mn) රසායනය</span>
+                        <span class="marks-tag">ලකුණු 75 යි</span>
+                    </div>
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) $\text{Mn}$ වල සම්පූර්ණ ඉලෙක්ට්‍රොනික වින්‍යාසය ලියන්න.</div>
+                        <div class="sub-q-title">(ii) $\text{Mn}$ වල සුලභ ඔක්සිකරණ අවස්ථා තුනක් ලියන්න.</div>
+                        <div class="sub-q-title">(iii) $\text{MnSO}_4 \cdot \text{H}_2\text{O}$ ජලයේ ද්‍රවණය කළ විට, $\mathbf{P}$ ද්‍රාවණය ලබාදෙයි.</div>
+                        <p style="padding-left:20px;">I. $\mathbf{P}$ ද්‍රාවණයේ වර්ණය සඳහන් කරන්න.</p>
+                        <p style="padding-left:20px;">II. මෙම වර්ණය ලබාදීමට ඉවහල් වන ප්‍රභේදයේ රසායනික సూත්‍රය සහ IUPAC නාමකරණය දෙන්න.</p>
+                        <div class="sub-q-title">(iv) පහත අවස්ථාවන්හි දී ඔබ නිරීක්ෂණය කරන්නේ කුමක් ද?</div>
+                        <p style="padding-left:20px;">I. $\mathbf{P}$ ද්‍රාවණයට තනුක $\text{NaOH}$ දැමූ විට</p>
+                        <p style="padding-left:20px;">II. ඉහත (iv)(I) හි ලැබුණු මිශ්‍රණය වාතයට නිරාවරණය කළ විට</p>
+                        <p style="padding-left:20px;">III. ඉහත (iv)(I) හි මිශ්‍රණයට සාන්ද්‍ර $\text{HCl}$ දැමූ විට</p>
+                        <div class="sub-q-title">(v) $\text{Mn}$ වල ඔක්සයිඩ පහක රසායනික సూත්‍ර දී, ඉන් එකිනෙකෙහි $\text{Mn}$ වල ඔක්සිකරණ අවස්ථාව ලියන්න. එක් එක් ඔක්සයිඩයේ ස්වභාවය හාස්මික, දුබල හාස්මික, උභයගුණී, දුබල ආම්ලික, ආම්ලික ලෙස සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(vi) $\text{Mn}$ වල වඩාත්ම සුලභ ඔක්සෝඇනායනයේ රසායනික సూත්‍රය දෙන්න.</div>
+                        <div class="sub-q-title">(vii) ඔබ ඉහත (vi) හි දැක්වූ ඔක්සෝඇනායනය ආම්ලික සහ හාස්මික මාධ්‍යවල ඔක්සිකාරකයක් ලෙස හැසිරෙන ආකාරය පෙන්වීමට තුලිත අර්ධ අයනික සමීකරණ දෙන්න.</div>
+                        <div class="sub-q-title">(viii) ජල තත්ත්ව පරාමිතීන් නිර්ණයයේදී $\text{MnSO}_4$ හි එක් භාවිතයක් සඳහන් කරන්න.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2022 QUESTION -->
+            <div class="question-card" data-year="2022">
+                <div class="q-header">
+                    <div class="q-title">
+                        <span class="year-badge">2022 A/L</span>
+                        <span>ප්‍රශ්නය 07 - AL/2022(2023)/02/S-II(B, C)</span>
+                    </div>
+                    <div class="q-actions">
+                        <button class="action-btn" onclick="openModal('ඉලෙක්ට්‍රො & ලිගන/2022-al-chemistry-past-paper-2fcd37-20.jpg')">🖼️ රූපය බලන්න (View Image)</button>
+                    </div>
+                </div>
+
+                <!-- PART A -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(a) ගැල්වානීය විද්‍යුත් රසායනික කෝෂ සහ ඉන්ධන කෝෂ</span>
+                        <span class="marks-tag">ලකුණු 75 යි</span>
+                    </div>
+                    <p>$25\text{ }^\circ\text{C}$ දී පහත (1) සහ (2) අර්ධ-ප්‍රතික්‍රියාවන් පදනම් කරගෙන ගැල්වානීය විද්‍යුත් රසායනික කෝෂයක් ගොඩනගන ලදී.</p>
+                    <p>$$2\text{H}_2\text{O}(\text{l}) + \text{O}_2(\text{g}) + 4\text{e} \rightarrow 4\text{OH}^-(\text{aq}) \quad (1); E^\circ = 0.40\text{ V}$$</p>
+                    <p>$$2\text{H}_2\text{O}(\text{l}) + 2\text{e} \rightarrow \text{H}_2(\text{g}) + 2\text{OH}^-(\text{aq}) \quad (2); E^\circ = -0.83\text{ V}$$</p>
+
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) මෙම කෝෂයෙහි ඇනෝඩීය හා කැතෝඩීය අර්ධ ප්‍රතික්‍රියාවන් හඳුනාගන්න.</div>
+                        <div class="sub-q-title">(ii) මෙම කෝෂයෙහි සම්පූර්ණ තුලිත කෝෂ ප්‍රතික්‍රියාව ලියන්න.</div>
+                        <div class="sub-q-title">(iii) $25\text{ }^\circ\text{C}$ දී කෝෂයෙහි $E^\circ_{\text{cell}}$ ගණනය කරන්න.</div>
+                        <div class="sub-q-title">(iv) කෝෂය $600\text{ s}$ ක කාලයක් තුළ ක්‍රියාත්මක කරන ලදී. මෙම කාලය තුළ $\text{H}_2(\text{g})\ 1.0\text{ mol}$ වැය විය.</div>
+                        <p style="padding-left:20px;">I. කෝෂය තුළින් ගමන් කළ ඉලෙක්ට්‍රෝන මවුල සංඛ්‍යාව ගණනය කරන්න.</p>
+                        <p style="padding-left:20px;">II. කෝෂය ක්‍රියාත්මක වන කාලය තුළ දී නිෂ්පාදනය වූ විද්‍යුත් ප්‍රමාණය (කූලෝම්වලින්) ගණනය කරන්න. ($1\text{ F} = 96,500\text{ C mol}^{-1}$)</p>
+                        <p style="padding-left:20px;">III. කෝෂය ක්‍රියාත්මක වන කාලය තුළ දී එමගින් ලැබුණු ධාරාව නියත ලෙස උපකල්පනය කරමින් එහි අගය ගණනය කරන්න.</p>
+                        <div class="sub-q-title">(v) ඉහත ගැල්වානීය විද්‍යුත් රසායනික කෝෂයේ $\text{H}_2(\text{g})$ වෙනුවට ප්‍රෝපේන් ($\text{C}_3\text{H}_8(\text{g})$) භාවිත කරයි.</div>
+                        <p style="padding-left:20px;">I. මෙහිදී ප්‍රෝපේන්, $\text{CO}_2(\text{g})$ හා $\text{H}_2\text{O}(\text{l})$ බවට පරිවර්තනය වන බව උපකල්පනය කරමින් ප්‍රෝපේන් ඉලෙක්ට්‍රෝඩය සඳහා අර්ධ-කෝෂ ප්‍රතික්‍රියාව ලියන්න.</p>
+                        <p style="padding-left:20px;">II. ඉහත (ii) හි පිළිතුරෙහි $\text{H}_2(\text{g})$ වෙනුවට ප්‍රෝපේන් භාවිත කර, සම්පූර්ණ කෝෂ ප්‍රතික්‍රියාව සඳහා තුලිත සමීකරණය ව්‍යුත්පන්න කරන්න.</p>
+                        <p style="padding-left:20px;">III. ප්‍රෝපේන් භාවිත කරන කෝෂයට වඩා $\text{H}_2(\text{g})$ භාවිත කරන කෝෂයෙන් ලැබෙන පාරිසරික වාසියක් හේතු දක්වමින් සඳහන් කරන්න.</p>
+                    </div>
+                </div>
+
+                <!-- PART B -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(b) 4 වන ආවර්තයේ d-ගොනුවේ සංකීර්ණ රසායනය</span>
+                        <span class="marks-tag">ලකුණු 75 යි</span>
+                    </div>
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) $\mathbf{X}$ යනු ආවර්තිතා වගුවේ හතරවන ආවර්තයට අයත් $d$-ගොනුවේ මූලද්‍රව්‍යයකි. තනුක $\text{HCl}$ සමග $\mathbf{X}$ ප්‍රතික්‍රියා කළ විට $\mathbf{X}_1$ ආවර්ණ ද්‍රාවණය හා $\mathbf{X}_2$ වායුව ලැබේ. තනුක $\text{NH}_4\text{OH}/\text{NH}_4\text{Cl}$ සමග $\mathbf{X}_1$ පිරියම් කර, ඉන්පසු මෙම ද්‍රාවණය තුළින් $\text{H}_2\text{S}$ බුබුලනය කළ විට, $\mathbf{X}_3$ සුදු අවක්ෂේපය ලැබේ. තනුක $\text{HCl}$ හි $\mathbf{X}_3$ ද්‍රවණය වේ. $\mathbf{X}_1$ ට තනුක $\text{NaOH}$ එක් කළ විට, $\mathbf{X}_4$ සුදු ජෙලටීනීය අවක්ෂේපය සෑදේ. වැඩිපුර තනුක $\text{NaOH}$ හි සහ වැඩිපුර තනුක $\text{NH}_4\text{OH}$ හි $\mathbf{X}_4$ ද්‍රවණය වී පිළිවෙළින් $\mathbf{X}_5$ හා $\mathbf{X}_6$ ලබාදෙයි. $\mathbf{X}_5$ හා $\mathbf{X}_6$ යන දෙකම ආවර්ණ වේ.</div>
+                        <p style="padding-left:20px;">I. $\mathbf{X}$ සහ $\mathbf{X}_1$ සිට $\mathbf{X}_6$ දක්වා විශේෂ හඳුනාගන්න. (රසායනික సూත්‍ර දෙන්න) <span class="note-box" style="display:inline-block; padding:2px 6px;">(හේතු අවශ්‍ය නැත)</span></p>
+                        <p style="padding-left:20px;">II. $\mathbf{X}$ හි ඉලෙක්ට්‍රොනික වින්‍යාසය ලියන්න.</p>
+                        <p style="padding-left:20px;">III. $\mathbf{X}_1$ ආවර්ණ මන්දැයි පැහැදිලි කරන්න.</p>
+                        <p style="padding-left:20px;">IV. $\mathbf{X}_6$ හි IUPAC නම ලියන්න.</p>
+                        
+                        <div class="sub-q-title" style="margin-top:15px;">(ii) $\mathbf{Y}$ ද ආවර්තිතා වගුවේම ඇති $d$-ගොනුවේ මූලද්‍රව්‍යයකි. $\mathbf{Y}$ ට $n$ හා $m$ සුලභ ඔක්සිකරණ අංක දෙක ඇත. $n$ ට වඩා $m$ විශාල වේ. ජලීය ද්‍රාවණයේදී $\mathbf{Y}^{n+}$ රෝස පැහැති $\mathbf{Y}_1$ විශේෂය සාදයි. $\mathbf{Y}_1$ අඩංගු ද්‍රාවණය තනුක $\text{NaOH}$ සමග පිරියම් කළ විට $\mathbf{Y}_2$ රෝස පැහැති අවක්ෂේපය සෑදේ. $\mathbf{Y}_1$ අඩංගු යන්තම් හාස්මික ද්‍රාවණයක් තුළින් $\text{H}_2\text{S}$ බුබුලනය කළ විට, $\mathbf{Y}_3$ කළු පැහැති අවක්ෂේපය ලැබේ. $\mathbf{Y}_1$ අඩංගු ද්‍රාවණයට වැඩිපුර සාන්ද්‍ර ඇමෝනියා එක් කළ විට කහ පැහැති දුඹුරු $\mathbf{Y}_4$ විශේෂය සෑදේ. $\mathbf{Y}_1$ අඩංගු ද්‍රාවණය සාන්ද්‍ර $\text{HCl}$ සමග පිරියම් කළ විට නිල් පැහැති $\mathbf{Y}_5$ විශේෂය ලැබේ. $\mathbf{Y}_4$ වාතයට නිරාවරණය කළ විට $\mathbf{Y}_6$ දුඹුරු පැහැති රතු විශේෂය සෑදේ.</div>
+                        <p style="padding-left:20px;">I. $n$ හා $m$ හි අගයන් දෙන්න.</p>
+                        <p style="padding-left:20px;">II. $\mathbf{Y}$ සහ $\mathbf{Y}_1$ සිට $\mathbf{Y}_6$ දක්වා විශේෂ හඳුනාගන්න. (රසායනික సూත්‍ර දෙන්න)</p>
+                        <p style="padding-left:20px;">III. $\mathbf{Y}^{n+}$ හා $\mathbf{Y}^{m+}$ හි ඉලෙක්ට්‍රොනික වින්‍යාස ලියන්න.</p>
+                        <p style="padding-left:20px;">IV. $\mathbf{Y}_5$ හි IUPAC නම ලියන්න.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2023 QUESTION -->
+            <div class="question-card" data-year="2023">
+                <div class="q-header">
+                    <div class="q-title">
+                        <span class="year-badge">2023 A/L</span>
+                        <span>ප්‍රශ්නය 07 - AL/2023(2024)/02/S-II(B, C)</span>
+                    </div>
+                    <div class="q-actions">
+                        <button class="action-btn" onclick="openModal('ඉලෙක්ට්‍රො & ලිගන/2023-al-chemistry-past-paper-c21227-19.jpg')">🖼️ රූපය බලන්න (View Image)</button>
+                    </div>
+                </div>
+
+                <!-- PART A -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(a) ඩැනියෙල් කෝෂය (Daniell Cell)</span>
+                        <span class="marks-tag">ලකුණු 75 යි</span>
+                    </div>
+                    <p>ඩැනියෙල් කෝෂයක් $\text{ZnSO}_4(\text{aq}, 1.0\text{ mol dm}^{-3})$ සහ $\text{CuSO}_4(\text{aq}, 1.0\text{ mol dm}^{-3})$ තුළ පිළිවෙළින් ගිල්වා ඇති $\text{Zn}$ සහ $\text{Cu}$ කූරුවලින් සමන්විත වේ. ද්‍රාවණ සච්ඡිද්‍ර පටලයකින් වෙන් කර ඇත. කෝෂය ක්‍රියාත්මක වන විට සම්පූර්ණ කෝෂ ප්‍රතික්‍රියාව පහත දී ඇත.</p>
+                    <p>$$\text{Zn(s)} + \text{Cu}^{2+}(\text{aq}) \rightarrow \text{Zn}^{2+}(\text{aq}) + \text{Cu(s)}$$</p>
+
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) ඇනෝඩය සහ කැතෝඩය හඳුනාගන්න.</div>
+                        <div class="sub-q-title">(ii) කෝෂයේ ඇනෝඩීය අර්ධ ප්‍රතික්‍රියාව ලියන්න.</div>
+                        <div class="sub-q-title">(iii) කෝෂයේ කැතෝඩීය අර්ධ ප්‍රතික්‍රියාව ලියන්න.</div>
+                        <div class="sub-q-title">(iv) ඉහත කෝෂය සඳහා කෝෂ අංකනය දෙන්න.</div>
+                        <div class="sub-q-title">(v) ඉහත දී ඇති ඩැනියෙල් කෝෂය සඳහා $25\text{ }^\circ\text{C}$ දී විද්‍යුත්ගාමක බලය ($E^\circ_{\text{cell}}$) ගණනය කරන්න.</div>
+                        <p>$$E^\circ_{\text{Cu}^{2+}(\text{aq})/\text{Cu(s)}} = 0.34\text{ V}, \quad E^\circ_{\text{Zn}^{2+}(\text{aq})/\text{Zn(s)}} = -0.76\text{ V}$$</p>
+                        <div class="sub-q-title">(vi) කෝෂය තුළින් $5.0\text{ A}$ ක ධාරාවක් ගලා යන විට $\text{Cu(s)}\ 3.175\text{ g}$ තැන්පත් වීම සඳහා ගතවන කාලය තත්පරවලින් ගණනය කරන්න. ($\text{Cu} = 63.5, 1\text{ F} = 96,500\text{ C mol}^{-1}$)</div>
+                        <div class="sub-q-title">(vii) කෝෂයෙන් ධාරාවක් ලබා ගන්නා විට $\text{Zn}$-කූර අඩංගු කෝෂ කුටීරයෙහි ඇති ද්‍රාවණයේ සන්නායකතාවය වෙනස් වන්නේ කෙසේද? හේතු දක්වමින් පැහැදිලි කරන්න.</div>
+                        <div class="sub-q-title">(viii) කෝෂයෙන් ධාරාවක් ලබා ගන්නා විට $\text{Cu}$-කූර අඩංගු කෝෂ කුටීරයෙහි ඇති ද්‍රාවණයෙහි වර්ණ තීව්‍රතාවයෙහි වෙනසක් සිදුවන බව නිරීක්ෂණය කරන ලදී. මෙම නිරීක්ෂණය පැහැදිලි කරන්න.</div>
+                        <div class="sub-q-title">(ix) ඉහත (v) හි ගණනය කළ විද්‍යුත්ගාමක බලයට වඩා වැඩි බාහිර විභවයක්, වෙනත් විද්‍යුත් රසායනික කෝෂයක් භාවිතයෙන් ඩැනියෙල් කෝෂයට ලබා දෙන ලදී. මෙම තත්ත්වය යටතේ ඩැනියෙල් කෝෂයෙහි සම්පූර්ණ කෝෂ ප්‍රතික්‍රියාව ලියන්න.</div>
+                    </div>
+                </div>
+
+                <!-- PART B -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(b) යකඩවල සංකීර්ණ සංයෝග (Iron Complex Chemistry)</span>
+                        <span class="marks-tag">ලකුණු 75 යි</span>
+                    </div>
+                    <p>$\mathbf{A, B, C}$ හා $\mathbf{D}$ යනු අෂ්ටතලීය ජ්‍යාමිතියක් ඇති යකඩ වල සංගත සංයෝග වේ. එම සංයෝගවල අණුක సూත්‍ර වනුයේ (පිළිවෙළින් නොවේ):</p>
+                    <p>$$\text{FeH}_{14}\text{N}_2\text{O}_4\text{Br}_3, \quad \text{FeH}_{15}\text{N}_5\text{Br}_2, \quad \text{FeKH}_4\text{O}_2\text{Br}_4, \quad \text{FeH}_{15}\text{N}_3\text{O}_3\text{Br}_2$$</p>
+                    <p>එක් එක් සංයෝගයේ ලිගන වර්ග දෙකක් ලෝහ අයනයට සංගත වී ඇත.</p>
+                    <ul style="margin-left:20px; color:var(--text-secondary);">
+                        <li><strong>A සංයෝගය</strong> : ජලීය ද්‍රාවණයේදී අයන තුනක් ලබාදෙයි. $\mathbf{A}$ හි ජලීය ද්‍රාවණයකට $\text{AgNO}_3(\text{aq})$ එක් කළ විට $\mathbf{A}$ මවුලයක් සඳහා කහ පැහැති අවක්ෂේපයක මවුල දෙකක් සෑදේ.</li>
+                        <li><strong>B සංයෝගය</strong> : ජලීය ද්‍රාවණයේදී අයන හතරක් ලබාදෙයි. $\mathbf{B}$ හි ජලීය ද්‍රාවණයකට $\text{AgNO}_3(\text{aq})$ එක් කළ විට $\mathbf{B}$ මවුලයක් සඳහා කහ පැහැති අවක්ෂේපයක මවුල තුනක් සෑදේ.</li>
+                        <li><strong>C සංයෝගය</strong> : ජලීය ද්‍රාවණයේදී අයන දෙකක් ලබාදෙයි. $\mathbf{C}$ හි ජලීය ද්‍රාවණයකට $\text{AgNO}_3(\text{aq})$ එක් කළ විට $\mathbf{C}$ මවුලයක් සඳහා කහ පැහැති අවක්ෂේපයක මවුලයක් සෑදේ.</li>
+                        <li><strong>D සංයෝගය</strong> : ජලීය ද්‍රාවණයේදී අයන දෙකක් ලබාදෙයි. $\mathbf{D}$ හි ජලීය ද්‍රාවණයකට $\text{AgNO}_3(\text{aq})$ එක් කළ විට කහ පැහැති අවක්ෂේපයක් නොසෑදේ.</li>
+                    </ul>
+
+                    <div class="sub-q" style="margin-top:15px;">
+                        <div class="sub-q-title">(i) යකඩ ($\text{Fe}$) වල සුලබ ඔක්සිකරණ අවස්ථා මොනවාද?</div>
+                        <div class="sub-q-title">(ii) කහ පැහැති අවක්ෂේපය හඳුනාගන්න. (රසායනික సూත්‍රය දෙන්න.) මෙම අවක්ෂේපය ද්‍රවණය කළ හැකි රසායනික ප්‍රතිකාරකයක් නම් කරන්න.</div>
+                        <div class="sub-q-title">(iii) $\mathbf{A, B, C}$ හා $\mathbf{D}$ එක් එක් සංයෝගයේ ලෝහ අයනයට සංගත වී ඇති ලිගන හඳුනාගන්න.</div>
+                        <div class="sub-q-title">(iv) $\mathbf{A, B, C}$ හා $\mathbf{D}$ එක් එක් සංයෝගයේ,</div>
+                        <p style="padding-left:20px;">I. යකඩවල ඔක්සිකරණ අවස්ථාව ලියන්න.</p>
+                        <p style="padding-left:20px;">II. යකඩවල ඉලෙක්ට්‍රෝනික වින්‍යාසය ලියන්න.</p>
+                        <div class="sub-q-title">(v) $\mathbf{A, B, C}$ හා $\mathbf{D}$ හි ව්‍යුහ දෙන්න.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2024 QUESTION -->
+            <div class="question-card" data-year="2024">
+                <div class="q-header">
+                    <div class="q-title">
+                        <span class="year-badge">2024 A/L</span>
+                        <span>ප්‍රශ්නය 07 - AL/2024/02/S-II(B, C)</span>
+                    </div>
+                    <div class="q-actions">
+                        <button class="action-btn" onclick="openModal('ඉලෙක්ට්‍රො & ලිගන/2024-al-chemistry-past-paper-60e60a-21.jpg')">🖼️ රූපය බලන්න (View Image)</button>
+                    </div>
+                </div>
+
+                <!-- PART A -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(a) MgCl₂ විද්‍යුත් විඡේදනය (Industrial Electrolysis of Molten MgCl₂)</span>
+                        <span class="marks-tag">ලකුණු 75 යි</span>
+                    </div>
+                    <p>නිශ්ක්‍රීය ඉලෙක්ට්‍රෝඩ (උදාහරණ: $\text{Pt}$, ග්‍රැෆයිට්) භාවිත කර විලීන $\text{MgCl}_2(\text{l})$ විද්‍යුත් විඡේදනයෙන් $\text{Mg}$ ලෝහය නිස්සාරණය කළ හැක.</p>
+                    <p>$$E^\circ_{\text{Mg}^{2+}(\text{l})/\text{Mg(s)}} = -2.37\text{ V}, \quad E^\circ_{\text{H}_2\text{O(l)}/\text{H}_2(\text{g})} = -0.63\text{ V}$$</p>
+
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) ඇනෝඩය හා කැතෝඩය හඳුනාගන්න. එක් එක් ඉලෙක්ට්‍රෝඩයෙහි සිදුවන අර්ධ ප්‍රතික්‍රියාව ලියන්න.</div>
+                        <div class="sub-q-title">(ii) සම්පූර්ණ කෝෂ ප්‍රතික්‍රියාව ලියන්න.</div>
+                        <div class="sub-q-title">(iii) කෝෂය ක්‍රියා කිරීමේදී බාහිර පරිපථය තුළින් ඉලෙක්ට්‍රෝන ධාරාව ගලන දිශාව සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(iv) පහත සඳහන් දෑ පැහැදිලි කරන්න.</div>
+                        <p style="padding-left:20px;">I. මෙම නිස්සාරණ ක්‍රියාවලියේදී $\text{MgCl}_2(\text{s})$ වෙනුවට විලීන $\text{MgCl}_2(\text{l})$ භාවිත කෙරේ.</p>
+                        <p style="padding-left:20px;">II. මෙම නිස්සාරණ ක්‍රියාවලියේදී $\text{MgCl}_2(\text{aq})$ ද්‍රාවණයක් භාවිත කළ නොහැක.</p>
+                        <div class="sub-q-title">(v) මෙම කෝෂය තුළින් $5.37\text{ A}$ ධාරාවක් පැයක කාලයක් යවා සෑදෙන $\text{Cl}_2(\text{g})\ 300\text{ K}$ සහ පීඩනය $1\text{ atm}\ (\sim 1.0 \times 10^5\text{ Pa})$ යටතේ එකතු කරගන්නා ලද්දේ නම්, නිපදවෙන $\text{Cl}_2(\text{g})$ හි පරිමාව $\text{dm}^3$ වලින් ගණනය කරන්න. ($1\text{ F} = 96,500\text{ C}$)</div>
+                    </div>
+                </div>
+
+                <!-- PART B -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(b) Co(III) සංකීර්ණ සංයෝග (Cobalt III Complexes)</span>
+                        <span class="marks-tag">ලකුණු 75 යි</span>
+                    </div>
+                    <p>(i) $\mathbf{P, Q, R, S}$ හා $\mathbf{T}$ යනු $\text{Co(III)}$ හි සංගත සංයෝග වේ. ඒවාට අෂ්ටතලීය ජ්‍යාමිතියක් ඇත. පහත දී ඇති ලැයිස්තුවෙන් සුදුසු විශේෂ තෝරා ගනිමින් මෙම සංගත සංයෝගයන්හි ව්‍යුහ సూත්‍ර දෙන්න හෝ ව්‍යුහ අඳින්න.</p>
+                    <p style="color:var(--accent-blue); font-weight:bold;">$$\text{Co}^{3+}, \text{K}^+, \text{NH}_3, \text{SO}_4^{2-}, \text{NO}_2^-, \text{Cl}^-$$</p>
+                    <div class="note-box">සටහන: ඉහත සංගත සංයෝගවල $\text{NO}_2^-$ ලෝහ අයනයට සම්බන්ධ වන විට ඒක-බන්ධන ලිගනයක් ලෙස හැසිරේ.</div>
+
+                    <ul style="margin-left:20px; color:var(--text-secondary);">
+                        <li><strong>P</strong> - උදාසීන ලිගන පමණක් ලෝහ අයනයට සංගත වී ඇත. $\mathbf{P}$ හි ජලීය ද්‍රාවණයක් තනුක $\text{HCl}$ සමග ප්‍රතික්‍රියා කළ විට රතු-දුඹුරු දුමාරයක් පිට වේ. ජලීය ද්‍රාවණයේදී $\mathbf{P}$, අයන හතරක් දෙයි.</li>
+                        <li><strong>Q</strong> - ලිගන වර්ග දෙකක් ලෝහ අයනයට සංගත වී ඇත. ඒවා උදාසීන ලිගන හා ඒක-පරමාණුක ඇනායනික ලිගන වේ. $\mathbf{Q}$ හි ජලීය ද්‍රාවණයකට $\text{BaCl}_2(\text{aq})$ එක් කළ විට, තනුක අම්ලවල අද්‍රාව්‍ය සුදු අවක්ෂේපයක් සෑදේ. ජලීය ද්‍රාවණයේදී $\mathbf{Q}$, අයන දෙකක් ලබාදෙයි.</li>
+                        <li><strong>R</strong> - ලිගන වර්ග දෙකක් ලෝහ අයනයට සංගත වී ඇත. ඒවා උදාසීන ලිගන හා බහු-පරමාණුක ඇනායනික ලිගන වේ. $\mathbf{R}$ ජ්‍යාමිතිය සමායවිකතාව පෙන්වයි. $\mathbf{R}$ හි ජලීය ද්‍රාවණය $\text{AgNO}_3(\text{aq})$ සමග ප්‍රතික්‍රියා කළ විට සුදු අවක්ෂේපයක් සෑදේ. එම අවක්ෂේපය තනුක $\text{NH}_4\text{OH}$ හි ද්‍රාව්‍ය වේ. ජලීය ද්‍රාවණයේදී $\mathbf{R}$, අයන දෙකක් ලබාදෙයි.</li>
+                        <li><strong>S</strong> - මෙය අයනික නොවන සංයෝගයකි. උදාසීන ලිගන හා බහු-පරමාණුක ඇනායනික ලිගන සමාන ගණනක් ලෝහ අයනයට සංගත වී ඇත.</li>
+                        <li><strong>T</strong> - ඒක-පරමාණුක ඇනායනික ලිගන පමණක් ලෝහ අයනයට සංගත වී ඇත. ජලීය ද්‍රාවණයේදී $\mathbf{T}$, අයන හතරක් දෙයි.</li>
+                    </ul>
+
+                    <div class="sub-q" style="margin-top:15px;">
+                        <div class="sub-q-title">(ii) I. $\mathbf{T}$ හි IUPAC නාමය ලියන්න.</div>
+                        <div class="sub-q-title">II. $\mathbf{R}$ හි ජ්‍යාමිතිය සමායවිකයන්හි ව්‍යුහ අඳින්න.</div>
+                        <div class="sub-q-title">(iii) $\mathbf{X}$ යනු අෂ්ටතලීය ජ්‍යාමිතියක් සහිත $\text{Co(III)}$ හි සංගත සංයෝගයකි. $\text{H}_2\text{O}$ හා $\text{CO}_3^{2-}$ ලිගන ලෝහ අයනයට සංගත වී ඇත. $\mathbf{X}$ හි ජලීය ද්‍රාවණයක් $\text{AgNO}_3(\text{aq})$ සමග පිරියම් කළ විට සාන්ද්‍ර $\text{NH}_4\text{OH}$ හි ද්‍රාව්‍ය ලා-කහ අවක්ෂේපයක් සෑදේ. ජලීය ද්‍රාවණයේදී $\mathbf{X}$, අයන දෙකක් දෙයි. $\mathbf{X}$ හි ව්‍යුහ సూත්‍රය දෙන්න හෝ ව්‍යුහය අඳින්න.</div>
+                        <div class="note-box">සටහන: $\text{CO}_3^{2-}$ ඔක්සිජන් පරමාණු දෙකක් මගින් ලෝහ අයනයට සංගත වේ.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2025 QUESTION -->
+            <div class="question-card" data-year="2025">
+                <div class="q-header">
+                    <div class="q-title">
+                        <span class="year-badge">2025 A/L</span>
+                        <span>ප්‍රශ්නය 07 - AL/2025/02/S-II(B, C)</span>
+                    </div>
+                    <div class="q-actions">
+                        <button class="action-btn" onclick="openModal('ඉලෙක්ට්‍රො & ලිගන/2025-al-chemistry-past-paper-1cc92d-20.jpg')">🖼️ රූපය බලන්න (View Image)</button>
+                    </div>
+                </div>
+
+                <!-- PART A -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(a) Au³⁺ / Cu²⁺ / Cu⁺ විද්‍යුත් රසායනික කෝෂය</span>
+                        <span class="marks-tag">ලකුණු 75 යි</span>
+                    </div>
+                    <p>$25\text{ }^\circ\text{C}$ දී $3\text{Cu}^+(\text{aq}) + \text{Au}^{3+}(\text{aq}) \rightarrow 3\text{Cu}^{2+}(\text{aq}) + \text{Au(s)}$ ප්‍රතික්‍රියාවෙහි විද්‍යුත් රසායනික හැසිරීම අධ්‍යයනය කිරීම සඳහා පහත විස්තර කරන විද්‍යුත් රසායනික කෝෂය ගොඩනගන ලදී. මෙම කෝෂය, බීකරයක ඇති $1.0\text{ mol dm}^{-3}\ \text{Au(NO}_3)_3(\text{aq})$ ද්‍රාවණයක ගිල්වන ලද $\text{Au(s)}$ ඉලෙක්ට්‍රෝඩය සහ වෙනත් බීකරයක ඇති එකිනෙක $1.0\text{ mol dm}^{-3}$ වන $\text{CuNO}_3(\text{aq})$ සහ $\text{Cu(NO}_3)_2(\text{aq})$ ද්‍රාවණයක තුළ ගිල්වා ඇති $\text{Pt(s)}$ ඉලෙක්ට්‍රෝඩයකින් සමන්විත වේ. මෙම අර්ධ-කෝෂ දෙක සාන්ද්‍රිත $\text{KNO}_3(\text{aq})$ ද්‍රාවණයකින් පුරවන ලද ලවණ-සේතුවකින් සහ වෝල්ට්මීටරයකින් සම්බන්ධ කර ඇත.</p>
+                    <p>$$25\text{ }^\circ\text{C} \text{ දී } E^\circ_{\text{Au}^{3+}(\text{aq})/\text{Au(s)}} = 1.50\text{ V} \quad \text{සහ} \quad E^\circ_{\text{Cu}^{2+}(\text{aq})/\text{Cu}^+(\text{aq})} = 0.16\text{ V} \text{ වේ.}$$</p>
+
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) මෙම විද්‍යුත් රසායනික කෝෂයෙහි දළ සටහන අඳින්න.</div>
+                        <div class="sub-q-title">(ii) මෙම විද්‍යුත් රසායනික කෝෂයෙහි ඇනෝඩය සහ කැතෝඩය හඳුනාගෙන ඒවාට අදාළ අර්ධ ප්‍රතික්‍රියා ලියන්න.</div>
+                        <div class="sub-q-title">(iii) මෙම විද්‍යුත් රසායනික කෝෂයෙහි ධන සහ සෘණ අග්‍ර හඳුනාගන්න.</div>
+                        <div class="sub-q-title">(iv) $25\text{ }^\circ\text{C}$ දී $E^\circ_{\text{cell}}$ ගණනය කරන්න.</div>
+                        <div class="sub-q-title">(v) මෙම කෝෂය ක්‍රියාකරන විට $\text{Pt(s)}$ ඉලෙක්ට්‍රෝඩයෙහි ස්කන්ධය වැඩි වේ ද, අඩු වේ ද, වෙනස් නොවේ ද? ඔබගේ පිළිතුර පැහැදිලි කරන්න.</div>
+                        <div class="sub-q-title">(vi) කෝෂය ක්‍රියාත්මක වීමට පෙර සහ පසු $\text{Au(s)}$-අර්ධ කෝෂයෙහි අඩංගු වන අයනික විශේෂයන් සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(vii) $25\text{ }^\circ\text{C}$ දී මිනිත්තු 30 ක් කෝෂය ක්‍රියාත්මක වූ පසු $\text{Au(s)}$ ඉලෙක්ට්‍රෝඩය මත $\text{Au(s)}\ 0.197\text{ g}$ ක් තැන්පත් විය.</div>
+                        <p style="padding-left:20px;">I. තැන්පත් වූ $\text{Au}$ මවුල සංඛ්‍යාව ගණනය කරන්න. ($\text{Au} = 197\text{ g mol}^{-1}$)</p>
+                        <p style="padding-left:20px;">II. මිනිත්තු 30 ක් තුළ කෝෂය හරහා ගමන් කළ ධාරාව නියතව තිබූ බව උපකල්පනය කරමින් එම ධාරාව ($\text{mA}$) ගණනය කරන්න.</p>
+                    </div>
+                </div>
+
+                <!-- PART B -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(b) අෂ්ටතලීය සහ තලීය සමචතුරස්‍රාකාර සංකීර්ණ සංයෝග</span>
+                        <span class="marks-tag">ලකුණු 75 යි</span>
+                    </div>
+                    <p>(i) $\mathbf{A, B, C, D}$ හා $\mathbf{E}$ සංගත සංයෝග වේ. ඒවාට අෂ්ටතලීය ජ්‍යාමිතියක් ඇත.</p>
+                    <p>I. පහත දී ඇති ලැයිස්තුවෙන් සුදුසු විශේෂ තෝරාගනිමින්, මෙම සංගත සංයෝගයන්හි ව්‍යුහ సూත්‍ර දෙන්න හෝ ව්‍යුහ අඳින්න.</p>
+                    <p style="color:var(--accent-blue); font-weight:bold;">$$\text{Na}^+, \text{Cu}^+, \text{Cu}^{2+}, \text{Br}^-, \text{NH}_3$$</p>
+
+                    <ul style="margin-left:20px; color:var(--text-secondary);">
+                        <li><strong>A</strong> : ලෝහ අයනයට ලිගන වර්ග දෙකක් එක හා සමාන සංඛ්‍යාවකින් සංගත වී ඇත. එහි සංකීර්ණ අයනයට $-1$ ක ආරෝපණයක් ඇත.</li>
+                        <li><strong>B</strong> : ලෝහ අයනයට ලිගන වර්ග දෙකක් සංගත වී ඇත. $\mathbf{B}$ හි ජලීය ද්‍රාවණයකට $\text{AgNO}_3(\text{aq})$ එක් කළ විට, සාන්ද්‍ර $\text{NH}_4\text{OH}$ හි ද්‍රාව්‍ය ලා කහ පැහැති අවක්ෂේපයක් සෑදේ.</li>
+                        <li><strong>C හා D</strong> : $\mathbf{C}$ හා $\mathbf{D}$ හි එකම මූලද්‍රව්‍යයන් අඩංගු වේ. එනමුදු, $\mathbf{C}$ හි සංකීර්ණ අයනයට $-2$ ක ආරෝපණයක් ඇති අතර, $\mathbf{D}$ හි එම අයනයට $-3$ ක ආරෝපණයක් ඇත.</li>
+                        <li><strong>E</strong> : ලෝහ අයනයට එක් ලිගන වර්ගයක් පමණක් සංගත වී ඇත. ජලීය ද්‍රාවණයේදී, $\mathbf{E}$ අයන දෙකක් දෙයි.</li>
+                    </ul>
+                    <div class="note-box">සැලකිය යුතුයි: සංකීර්ණ අයනයක, ලිගන කිහිපයක් සංගත වූ එක් ලෝහ අයනයක් ඇත.</div>
+                    <p>II. $\mathbf{E}$ හි IUPAC නම දෙන්න.</p>
+
+                    <p style="margin-top:15px;">(ii) $\mathbf{X}$ හා $\mathbf{Y}\ d$-ගොනුවේ $\text{M(II)}$ නම් ලෝහ අයනයක සංකීර්ණ අයන වේ. ඒවාට තලීය සමචතුරස්‍රාකාර ජ්‍යාමිතියක් ඇත.</p>
+                    <ul style="margin-left:20px; color:var(--text-secondary);">
+                        <li><strong>X</strong> : එතිලීන්ඩයිඇමීන් පමණක් $\text{M(II)}$ ට සංගත වී ඇත.</li>
+                        <li><strong>Y</strong> : එතිලීන්ඩයිඇමීන් හා $\text{H}_2\text{O}, \text{M(II)}$ ට සංගත වී ඇත.</li>
+                    </ul>
+                    <p>$\mathbf{X}$ හා $\mathbf{Y}$ හි ව්‍යුහ సూත්‍ර ලියා, ඒවායෙහි ව්‍යුහ අඳින්න.</p>
+                    <div class="note-box">
+                        • එතිලීන්ඩයිඇමීන්හි ව්‍යුහය $\text{NH}_2-\text{CH}_2-\text{CH}_2-\text{NH}_2$ වේ.<br>
+                        • එතිලීන්ඩයිඇමීන්හි $\text{N}$ පරමාණු දෙකෙන්ම $\text{M(II)}$ ට සංගත වේ.<br>
+                        • ව්‍යුහ సూත්‍රයෙහි එතිලීන්ඩයිඇමීන් නිරූපණය කිරීම සඳහා 'en' භාවිත කරන්න.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Image Modal Viewer -->
+    <div id="imgModal" class="modal">
+        <span class="close-modal" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImg">
+    </div>
+
+    <footer>
+        <p>G.C.E. Advanced Level Chemistry Past Papers Collection (2018 - 2025) | White Theme & Responsive</p>
+    </footer>
+
+    <script>
+        function filterYear(year, element) {
+            document.querySelectorAll('.year-tab').forEach(tab => tab.classList.remove('active'));
+            element.classList.add('active');
+
+            const cards = document.querySelectorAll('.question-card');
+            cards.forEach(card => {
+                if (year === 'all' || card.getAttribute('data-year') === year) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        function filterQuestions() {
+            const query = document.getElementById('searchInput').value.toLowerCase();
+            const cards = document.querySelectorAll('.question-card');
+
+            cards.forEach(card => {
+                const text = card.innerText.toLowerCase();
+                if (text.includes(query)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        function openModal(imgSrc) {
+            document.getElementById('modalImg').src = imgSrc;
+            document.getElementById('imgModal').style.display = 'flex';
+        }
+
+        function closeModal() {
+            document.getElementById('modalImg').src = '';
+            document.getElementById('imgModal').style.display = 'none';
+        }
+    </script>
+</body>
+</html>

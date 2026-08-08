@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G.C.E. A/L Chemistry - කර්මාන්ත & පරිසර රසායනය (2018-2025)</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+Sinhala:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- MathJax for chemical equations and formulas -->
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            svg: { fontCache: 'global' }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {
+            --bg-body: #f8fafc;
+            --bg-card: #ffffff;
+            --text-primary: #0f172a;
+            --text-secondary: #334155;
+            --text-muted: #64748b;
+            --border-color: #e2e8f0;
+            --accent-emerald: #059669;
+            --accent-teal: #0d9488;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.08);
+            --shadow-lg: 0 10px 20px -3px rgba(0,0,0,0.1);
+            --warning-bg: #fffbe6;
+            --warning-border: #ffe58f;
+            --warning-text: #d48806;
+            --danger-bg: #fef2f2;
+            --danger-border: #fecaca;
+            --danger-text: #991b1b;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Noto Sans Sinhala', 'Inter', sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-primary);
+            line-height: 1.7;
+            padding-bottom: 60px;
+        }
+
+        /* Top Warning Banners */
+        .ai-banner {
+            background-color: var(--danger-bg);
+            border-bottom: 1px solid var(--danger-border);
+            color: var(--danger-text);
+            padding: 10px 20px;
+            text-align: center;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .ai-banner-sub {
+            background-color: var(--warning-bg);
+            border-bottom: 1px solid var(--warning-border);
+            color: var(--warning-text);
+            padding: 9px 20px;
+            text-align: center;
+            font-size: 0.88rem;
+            font-weight: 500;
+        }
+
+        header {
+            background-color: var(--bg-card);
+            border-bottom: 1px solid var(--border-color);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 16px 0;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo-area h1 {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--accent-emerald);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-area p {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .nav-btn {
+            background-color: #f1f5f9;
+            border: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            padding: 8px 16px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 0.88rem;
+            font-weight: 600;
+            transition: all 0.25s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .nav-btn:hover, .nav-btn.active {
+            background-color: var(--accent-emerald);
+            border-color: var(--accent-emerald);
+            color: #ffffff;
+            box-shadow: 0 2px 8px rgba(5, 150, 105, 0.25);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* Controls Section */
+        .controls-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .search-box {
+            position: relative;
+            margin-bottom: 16px;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 12px 20px 12px 45px;
+            background-color: #f8fafc;
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            color: var(--text-primary);
+            font-size: 0.95rem;
+            outline: none;
+            transition: border-color 0.25s;
+        }
+
+        .search-box input:focus {
+            border-color: var(--accent-emerald);
+            background-color: #ffffff;
+            box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.1);
+        }
+
+        .search-box svg {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            fill: var(--text-muted);
+        }
+
+        .year-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .year-tab {
+            background-color: #f1f5f9;
+            border: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            padding: 6px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.88rem;
+            transition: all 0.2s ease;
+        }
+
+        .year-tab:hover {
+            background-color: #e2e8f0;
+            color: var(--text-primary);
+        }
+
+        .year-tab.active {
+            background-color: var(--accent-emerald);
+            color: #ffffff;
+            border-color: var(--accent-emerald);
+            box-shadow: 0 2px 6px rgba(5, 150, 105, 0.3);
+        }
+
+        /* Question Cards */
+        .question-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 35px;
+            box-shadow: var(--shadow-md);
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .question-card:hover {
+            box-shadow: var(--shadow-lg);
+        }
+
+        .question-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background-color: var(--accent-emerald);
+        }
+
+        .q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid var(--border-color);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .q-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .year-badge {
+            background-color: #ecfdf5;
+            border: 1px solid #a7f3d0;
+            color: var(--accent-emerald);
+            padding: 3px 10px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 700;
+        }
+
+        .q-actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .action-btn {
+            background-color: #f8fafc;
+            border: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            padding: 6px 14px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: all 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .action-btn:hover {
+            background-color: #f1f5f9;
+            border-color: #cbd5e1;
+            color: var(--text-primary);
+        }
+
+        .part-block {
+            background-color: #f8fafc;
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 22px;
+            margin-top: 20px;
+        }
+
+        .part-header {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--accent-emerald);
+            margin-bottom: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .marks-tag {
+            font-size: 0.82rem;
+            color: #b45309;
+            background-color: #fef3c7;
+            padding: 2px 8px;
+            border-radius: 4px;
+            border: 1px solid #fde68a;
+            font-weight: 600;
+        }
+
+        .sub-q {
+            margin-top: 12px;
+            padding-left: 15px;
+            border-left: 2px solid #cbd5e1;
+        }
+
+        .sub-q-title {
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 6px;
+        }
+
+        .note-box {
+            background-color: var(--warning-bg);
+            border-left: 3px solid #f59e0b;
+            padding: 10px 15px;
+            margin: 12px 0;
+            border-radius: 0 8px 8px 0;
+            font-size: 0.9rem;
+            color: var(--warning-text);
+            font-weight: 500;
+        }
+
+        .diagram-container {
+            margin: 20px 0;
+            text-align: center;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .diagram-container svg {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .table-custom {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 0.92rem;
+        }
+
+        .table-custom th, .table-custom td {
+            border: 1px solid var(--border-color);
+            padding: 10px 14px;
+            text-align: left;
+        }
+
+        .table-custom th {
+            background-color: #f1f5f9;
+            color: var(--text-primary);
+            font-weight: 700;
+        }
+
+        .table-custom tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+
+        /* Image Viewer Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(15, 23, 42, 0.85);
+            backdrop-filter: blur(6px);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            max-width: 92%;
+            max-height: 92vh;
+            border-radius: 8px;
+            box-shadow: var(--shadow-lg);
+            object-fit: contain;
+            background-color: #fff;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: #ffffff;
+            font-size: 32px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border-color);
+            background-color: var(--bg-card);
+            margin-top: 50px;
+        }
+
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .question-card {
+                padding: 20px;
+            }
+            .part-block {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- TOP NOTICES -->
+    <div class="ai-banner">
+        ⚠️ PDF to web convert by AI model, AI Can mistake.
+    </div>
+    <div class="ai-banner-sub">
+        📌 රූපසටහන් 100% නිවැරදි නොවන බැවින් "🖼️ රූපය බලන්න" බොත්තම මගින් නිවැරදි ප්‍රශ්න පත්‍රයට අදාළ පිටුව බලාගත හැක.
+    </div>
+
+    <header>
+        <div class="header-container">
+            <div class="logo-area">
+                <h1>🏭 කර්මාන්ත & පරිසර රසායනය (2018 - 2025)</h1>
+                <p>G.C.E. A/L Chemistry Past Paper Structured Questions Collection</p>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-btn">🏠 ප්‍රධාන පිටුව (Home)</a>
+                <a href="electro_and_ligands_2018_2025.html" class="nav-btn">⚡ ඉලෙක්ට්‍රො & ලිගන</a>
+                <a href="#" class="nav-btn active">🏭 කර්මාන්ත & පරිසරය</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="controls-card">
+            <div class="search-box">
+                <svg width="20" height="20" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+                <input type="text" id="searchInput" placeholder="ප්‍රශ්න සෙවීම (උදා: ඩව්, සොල්වේ, ස්පර්ශ, බහුඅවයවක, ජෛව ඩීසල්, ඕසෝන්)..." onkeyup="filterQuestions()">
+            </div>
+            <div class="year-tabs">
+                <button class="year-tab active" onclick="filterYear('all', this)">සියලුම වසර (All Years)</button>
+                <button class="year-tab" onclick="filterYear('2018', this)">2018</button>
+                <button class="year-tab" onclick="filterYear('2019', this)">2019</button>
+                <button class="year-tab" onclick="filterYear('2020', this)">2020</button>
+                <button class="year-tab" onclick="filterYear('2021', this)">2021</button>
+                <button class="year-tab" onclick="filterYear('2022', this)">2022</button>
+                <button class="year-tab" onclick="filterYear('2023', this)">2023</button>
+                <button class="year-tab" onclick="filterYear('2024', this)">2024</button>
+                <button class="year-tab" onclick="filterYear('2025', this)">2025</button>
+            </div>
+        </div>
+
+        <div id="questionsList">
+
+            <!-- 2018 QUESTION -->
+            <div class="question-card" data-year="2018">
+                <div class="q-header">
+                    <div class="q-title">
+                        <span class="year-badge">2018 A/L</span>
+                        <span>ප්‍රශ්නය 09(a) & 10(b) - AL/2018/02-S-II(B, C)</span>
+                    </div>
+                    <div class="q-actions">
+                        <button class="action-btn" onclick="openModal('කර්මාන්ත/2018-al-chemistry-past-paper-24b78f-23.jpg')">🖼️ පිටුව 13 බලන්න (View Page 13)</button>
+                        <button class="action-btn" onclick="openModal('කර්මාන්ත/2018-al-chemistry-past-paper-24b78f-24.jpg')">🖼️ පිටුව 14 බලන්න (View Page 14)</button>
+                    </div>
+                </div>
+
+                <!-- PART A: 2018 Q9(a) Environmental Chemistry -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(a) පාරිසරික ගැටලු සහ වායුගෝලීය රසායනය (Environmental Issues)</span>
+                        <span class="marks-tag">ලකුණු 7.5 යි</span>
+                    </div>
+                    <p>පහත සඳහන් ප්‍රශ්න පරිසරය සහ ඊට අදාළ ගැටලු මත පදනම් වේ.</p>
+
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) ගෝලීය උණුසුම්කරණයට දායක වන හරිතාගාර වායු තුනක් හඳුනාගන්න. ගෝලීය උණුසුම්කරණය නිසා ඇති වන ප්‍රතිවිපාක දෙකක් සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(ii) ගල් අඟුරු බලාගාර නිසා ඇති වන ගෝලීය පාරිසරික ගැටලු හොඳින් ප්‍රකට වී ඇත. ගංගා සහ ජලාශ වල සමහර ජල තත්ත්ව පරාමිතීන් වෙනස් වීම සඳහා සැලකිය යුතු ලෙස දායක වන එවැනි එක් ගැටලුවක් හඳුනාගන්න.</div>
+                        <div class="sub-q-title">(iii) ඉහත (ii) හි හඳුනාගන්නා ලද පාරිසරික ගැටලුව සඳහා හේතු වන රසායනික විශේෂය නම් කරන්න. මෙම ගැටලුව නිසා බලපෑමට ලක් විය හැකි ජල තත්ත්ව පරාමිතීන් තුනක් සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(iv) වායුගෝලයේ ඕසෝන් මට්ටම වෙනස් කරන (වැඩි කරන හෝ අඩු කරන) පාරිසරික ගැටලු දෙකක් හඳුනාගෙන මෙම වෙනස් වීම් සිදුවන්නේ කෙසේ දැයි තුලිත රසායනික සමීකරණ ආධාරයෙන් කෙටියෙන් පැහැදිලි කරන්න.</div>
+                        <div class="sub-q-title">(v) I. "උත්ප්‍රේරක පරිවර්තක (catalytic converters) මගින් වාහන පිටාර වායුවෙහි ඇති අහිතකර වායු බහුතරයක්, සාපේක්ෂව අහිතකර බවින් අඩු වායු බවට පරිවර්තනය කරනු ලැබේ." මෙම ප්‍රකාශය කෙටියෙන් පැහැදිලි කරන්න.</div>
+                        <p style="padding-left:20px;">II. උත්ප්‍රේරක පරිවර්තකයක් මගින් අහිතකර බවින් අඩු වායුවක් බවට පරිවර්තනය නොවන අහිතකර වායුව ($\text{CO}_2$ හැර) නම් කරන්න. මෙම අහිතකර වායුව වාහන එන්ජිම තුළ නිපදවෙන්නේ කෙසේ දැයි කෙටියෙන් සඳහන් කරන්න.</p>
+                    </div>
+                </div>
+
+                <!-- PART B: 2018 Q10(b) Industrial Chemistry Flowchart -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(b) කාර්මික නිෂ්පාදන ගැලීම් සටහන (Industrial Chemical Processes)</span>
+                        <span class="marks-tag">ලකුණු 7.5 යි</span>
+                    </div>
+                    <p>$\mathbf{P}_1$ හා $\mathbf{P}_2$ යන වැදගත් සංයෝග දෙකක් හා ඒවායින් ව්‍යුත්පන්න කරනු ලබන $\mathbf{P}_3, \mathbf{P}_4$ හා $\mathbf{P}_5$ යන තවත් වැදගත් සංයෝග තුනක් නිපදවන අයුරු පහත දී ඇති ගැලීම් සටහනෙහි දැක්වේ. $\text{Na}_2\text{CO}_3$ නිෂ්පාදනයේ දී $\mathbf{P}_1$ අමුද්‍රව්‍යයක් ලෙස භාවිත වේ. $\mathbf{P}_1$ හා $\mathbf{P}_2$ අතර ප්‍රතික්‍රියාවෙන් $\mathbf{P}_3$ නිෂ්පාදනය කළ හැක. $\mathbf{P}_3$ පොහොරක් ලෙස හා ස්ෆෝටකයක් ලෙස භාවිත වේ. බහුල වශයෙන් භාවිත වන පොහොරක් වන $\mathbf{P}_4$ නිෂ්පාදනයේ දී ද $\mathbf{P}_1$ භාවිත වේ. වැදගත් තාපස්ථාපන බහු අවයවකයක් වන $\mathbf{P}_5$ සංස්ලේෂණයේ දී $\mathbf{P}_4$ භාවිත වේ.</p>
+
+                    <!-- Industrial Flowchart SVG -->
+                    <div class="diagram-container">
+                        <svg width="450" height="260" viewBox="0 0 450 260">
+                            <!-- Process Nodes -->
+                            <rect x="260" y="70" width="60" height="35" rx="5" fill="#f8fafc" stroke="#059669" stroke-width="2"/>
+                            <text x="290" y="92" fill="#059669" font-weight="bold" font-size="12" text-anchor="middle">M₁</text>
+
+                            <rect x="260" y="190" width="60" height="35" rx="5" fill="#f8fafc" stroke="#059669" stroke-width="2"/>
+                            <text x="290" y="212" fill="#059669" font-weight="bold" font-size="12" text-anchor="middle">M₂</text>
+
+                            <rect x="150" y="140" width="60" height="35" rx="5" fill="#f8fafc" stroke="#059669" stroke-width="2"/>
+                            <text x="180" y="162" fill="#059669" font-weight="bold" font-size="12" text-anchor="middle">M₃</text>
+
+                            <!-- Products -->
+                            <rect x="350" y="110" width="40" height="30" fill="#ffffff" stroke="#d48806"/>
+                            <text x="370" y="130" fill="#d48806" font-weight="bold" font-size="12" text-anchor="middle">P₁</text>
+
+                            <rect x="350" y="220" width="40" height="30" fill="#ffffff" stroke="#d48806"/>
+                            <text x="370" y="240" fill="#d48806" font-weight="bold" font-size="12" text-anchor="middle">P₂</text>
+
+                            <rect x="400" y="165" width="40" height="30" fill="#ffffff" stroke="#d48806"/>
+                            <text x="420" y="185" fill="#d48806" font-weight="bold" font-size="12" text-anchor="middle">P₃</text>
+
+                            <rect x="150" y="190" width="40" height="30" fill="#ffffff" stroke="#d48806"/>
+                            <text x="170" y="210" fill="#d48806" font-weight="bold" font-size="12" text-anchor="middle">P₄</text>
+
+                            <rect x="210" y="190" width="40" height="30" fill="#ffffff" stroke="#d48806"/>
+                            <text x="230" y="210" fill="#d48806" font-weight="bold" font-size="12" text-anchor="middle">P₅</text>
+
+                            <!-- Legend / Sources -->
+                            <text x="225" y="25" fill="#64748b" font-size="11" text-anchor="middle">M: නිෂ්පාදන ක්‍රියාවලිය | PC: භෞතික/රසායනික ක්‍රියාවලිය | P: ඵලය</text>
+                        </svg>
+                    </div>
+
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) $\mathbf{P}_1, \mathbf{P}_2, \mathbf{P}_3, \mathbf{P}_4$ හා $\mathbf{P}_5$ හඳුනාගන්න.</div>
+                        <div class="sub-q-title">(ii) $\mathbf{R}_1, \mathbf{R}_2$ හා $\mathbf{R}_3$ හඳුනාගන්න.</div>
+                        <div class="sub-q-title">(iii) $\mathbf{X}_1, \mathbf{X}_2$ හා $\mathbf{X}_3$ හඳුනාගන්න.</div>
+                        <div class="sub-q-title">(iv) $\mathbf{S}$ හඳුනාගන්න.</div>
+                        <div class="sub-q-title">(v) අදාළ අවස්ථාවලදී තුලිත රසායනික සමීකරණ දෙමින් $\mathbf{PC}_1$ හා $\mathbf{PC}_2$ හි සිදු වන ක්‍රියාවලි කෙටියෙන් සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(vi) $\mathbf{M}_1, \mathbf{M}_2$ හා $\mathbf{M}_3$ නිෂ්පාදන ක්‍රියාවලි හඳුනාගන්න. <span class="note-box" style="display:inline-block; padding:2px 6px;">(උදා: ස්පර්ශ ක්‍රමය හෝ H₂SO₄ නිෂ්පාදනය.)</span></div>
+                        <div class="sub-q-title">(vii) $\mathbf{M}_1, \mathbf{M}_2$ හා $\mathbf{M}_3$ හි සිදුවන ප්‍රතික්‍රියා සඳහා තුලිත රසායනික සමීකරණ සුදුසු තත්ත්ව සමග දෙන්න.</div>
+                        <div class="sub-q-title">(viii) I. $\mathbf{P}_1$ හා $\mathbf{P}_2$ යන එක් එක් සංයෝගය සඳහා ඉහත සඳහන් කර නොමැති එක් භාවිතයක් බැගින් දෙන්න.</div>
+                        <p style="padding-left:20px;">II. අමුද්‍රව්‍යයක් ලෙස භාවිත කිරීම හැර, $\mathbf{P}_1$ නිෂ්පාදන ක්‍රියාවලියෙහි $\mathbf{R}_1$ හි එක් ප්‍රයෝජනයක් දෙන්න.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2019 QUESTION -->
+            <div class="question-card" data-year="2019">
+                <div class="q-header">
+                    <div class="q-title">
+                        <span class="year-badge">2019 A/L</span>
+                        <span>ප්‍රශ්නය 10 - AL/2019/02-S-II(B, C)(NEW)</span>
+                    </div>
+                    <div class="q-actions">
+                        <button class="action-btn" onclick="openModal('කර්මාන්ත/2019-al-chemistry-past-paper-55f421-24.jpg')">🖼️ රූපය 1 බලන්න</button>
+                        <button class="action-btn" onclick="openModal('කර්මාන්ත/2019-al-chemistry-past-paper-55f421-25.jpg')">🖼️ රූපය 2 බලන්න</button>
+                    </div>
+                </div>
+
+                <!-- PART A -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(a) ඩව් ක්‍රියාවලිය මගින් Mg නිස්සාරණය (Dow Process)</span>
+                        <span class="marks-tag">ලකුණු 50 යි</span>
+                    </div>
+                    <p>ඩව් ක්‍රියාවලිය (Dow Process) යොදා ගනිමින් මැග්නීසියම් ලෝහය ($\text{Mg}$) නිෂ්පාදනය කිරීම සඳහා වූ ගැලීම් සටහන පදනම් කරගනිමින් පහත ප්‍රශ්නවලට පිළිතුරු සපයන්න.</p>
+
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) ආරම්භක ද්‍රව්‍යය $\mathbf{A}$ හඳුනාගන්න.</div>
+                        <div class="sub-q-title">(ii) $\mathbf{B, C, D, E, F}$ සහ $\mathbf{G}$ හි උපයෝගී කරගන්නා ක්‍රියාවලි පහත දැක්වෙන ලැයිස්තුවෙන් හඳුනාගන්න.</div>
+                        <div class="note-box">ලැයිස්තුව: වාෂ්පීකරණය, ද්‍රවණය කිරීම, තාප වියෝජනය, විද්‍යුත්විඡේදනය, ප්‍රතිකාරකයක් ප්‍රතික්‍රියාකරණය, අවක්ෂේපණය</div>
+                        <div class="sub-q-title">(iii) $\mathbf{B}$ හි භාවිත කරන රසායනික සංයෝගය හඳුනාගන්න.</div>
+                        <div class="sub-q-title">(iv) $\mathbf{P, Q, R}$ සහ $\mathbf{T}$ රසායනික විශේෂ හඳුනාගන්න.</div>
+                        <div class="sub-q-title">(v) $\mathbf{B, C, D}$ හා $\mathbf{F}$ වල සිදුවන ක්‍රියාවලි සඳහා තුලිත රසායනික සමීකරණ/අර්ධ ප්‍රතික්‍රියා දෙන්න. <span class="note-box" style="display:inline-block; padding:2px 6px;">(සැලකිය යුතුයි: අර්ධ ප්‍රතික්‍රියා ලිවීමේ දී අදාළ අවස්ථාවන්හි ඇනෝඩය හා කැතෝඩය හඳුනාගන්න.)</span></div>
+                        <div class="sub-q-title">(vi) $\mathbf{G}$ හි සිදුවන ප්‍රතික්‍රියාවේ වැදගත්කම සඳහන් කරන්න.</div>
+                    </div>
+                </div>
+
+                <!-- PART B -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(b) පාරිසරික රසායනය සහ ජල තත්ත්ව පරාමිතීන්</span>
+                        <span class="marks-tag">ලකුණු 50 යි</span>
+                    </div>
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) පහත දක්වා ඇති කර්මාන්ත සලකන්න:</div>
+                        <p style="padding-left:15px; color:var(--accent-emerald); font-weight:600;">• ගල් අඟුරු බලාගාර | • සීතකරණ සහ වායුසමීකරණ | • ප්‍රවාහනය | • කෘෂිකර්මාන්තය | • සත්ව පාලනය</p>
+                        <p style="padding-left:15px;">1. ඉහත දක්වා ඇති කර්මාන්ත පහම ගෝලීය උණුසුම්වීමට දායක වේ. එක් එක් කර්මාන්තය ආශ්‍රිත ගෝලීය උණුසුම්වීමට දායක වන වායුමය රසායනික විශේෂ හඳුනාගන්න.</p>
+                        <p style="padding-left:15px;">2. ගෝලීය උණුසුම්වීම නිසා ඇතිවිය හැකි හානිකර දේශගුණික විපර්යාස තුනක් සඳහන් කරන්න.</p>
+                        <div class="sub-q-title">(ii) ඉහත (i) හි දී ඇති කර්මාන්ත අතුරෙන්</div>
+                        <p style="padding-left:15px;">I. ප්‍රකාශ රසායනික ධූමිකාවට, II. අම්ල වැසිවලට, III. සුපෝෂණයට දායක වන ප්‍රධාන කර්මාන්තය/කර්මාන්ත හඳුනාගන්න.</p>
+                        <div class="sub-q-title">(iii) ශ්‍රී ලංකාවේ කෘත්‍රිම වැසි ඇති කිරීම සඳහා $\text{NaCl}, \text{CaCl}_2, \text{NaBr}$ සියුම් අංශු විසුරුවන ලදී.</div>
+                        <p style="padding-left:15px;">මෙම ලවණ ජලයට ඇතුල්වීම හේතුවෙන් සෘජුවම I. බලපෑමට ලක්වන, II. බලපෑමට ලක් නොවන ජල තත්ත්ව පරාමිතීන් පහත ලැයිස්තුවෙන් තෝරා හේතු දක්වන්න.</p>
+                        <div class="note-box">ලැයිස්තුව: pH, සන්නායකතාව, ආවිලතාව, ද්‍රාව්‍ය ඔක්සිජන්</div>
+                    </div>
+                </div>
+
+                <!-- PART C -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(c) ජෛව ඩීසල් නිෂ්පාදනය (Biodiesel Production)</span>
+                        <span class="marks-tag">ලකුණු 50 යි</span>
+                    </div>
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) ජෛව ඩීසල් නිෂ්පාදනයේ දී භාවිත වන අමුද්‍රව්‍ය සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(ii) එම එක් එක් අමුද්‍රව්‍යයේ ඇති ප්‍රධාන රසායනික සංයෝගය අදාළ අවස්ථාවන්හි නම් කරන්න.</div>
+                        <div class="sub-q-title">(iii) පාසල් රසායනාගාරයේ දී ජෛව ඩීසල් නිෂ්පාදනයට උත්ප්‍රේරකය වශයෙන් යොදා ගනු ලබන රසායනික සංයෝගයේ නම සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(iv) ජෛව ඩීසල් සංස්ලේෂණය පෙන්වීමට තුලිත රසායනික සමීකරණයක් දෙන්න.</div>
+                        <div class="sub-q-title">(v) උත්ප්‍රේරකය වැඩිපුර යොදා ගතහොත් සිදුවිය හැකි අතුරු ප්‍රතික්‍රියාවක් එහි ඵල සමග හඳුනාගන්න.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2020 QUESTION -->
+            <div class="question-card" data-year="2020">
+                <div class="q-header">
+                    <div class="q-title">
+                        <span class="year-badge">2020 A/L</span>
+                        <span>ප්‍රශ්නය 10 - AL/2020/02-S-II(B, C)(NEW)</span>
+                    </div>
+                    <div class="q-actions">
+                        <button class="action-btn" onclick="openModal('කර්මාන්ත/2020-al-chemistry-past-paper-254d7e-24.jpg')">🖼️ රූපය බලන්න (View Image)</button>
+                    </div>
+                </div>
+
+                <!-- PART A -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(a) ටයිටේනියම් ඩයොක්සයිඩ් (TiO₂) නිෂ්පාදනය</span>
+                        <span class="marks-tag">ලකුණු 50 යි</span>
+                    </div>
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) "ක්ලෝරයිඩ් ක්‍රියාවලිය" මගින් $\text{TiO}_2$ නිෂ්පාදනය සඳහා භාවිත වන අමුද්‍රව්‍ය නම් කරන්න.</div>
+                        <div class="sub-q-title">(ii) නිසි අවස්ථාවන්හි තුලිත රසායනික සමීකරණ භාවිත කරමින් $\text{TiO}_2$ නිෂ්පාදන ක්‍රියාවලිය කෙටියෙන් විස්තර කරන්න.</div>
+                        <div class="sub-q-title">(iii) $\text{TiO}_2$ වල ගුණ තුනක් සඳහන් කර, එක් එක් ගුණයට අදාළ භාවිතයක් බැගින් දෙන්න.</div>
+                        <div class="sub-q-title">(iv) ශ්‍රී ලංකාවේ $\text{TiO}_2$ නිෂ්පාදන කර්මාන්ත ශාලාවක් ස්ථාපිත කිරීමට සපුරාලිය යුතු අවශ්‍යතා තුනක් සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(v) ඉහත නිෂ්පාදන ක්‍රියාවලිය ගෝලීය උණුසුම සඳහා දායකවන්නේ ද? ඔබේ පිළිතුර සාධාරණීකරණය කරන්න.</div>
+                    </div>
+                </div>
+
+                <!-- PART B -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(b) හරිතාගාර බලපෑම සහ ඕසෝන් වියෝජනය</span>
+                        <span class="marks-tag">ලකුණු 50 යි</span>
+                    </div>
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) හරිතාගාර ආවරණය යනුවෙන් අදහස් වන්නේ කුමක්දැයි කෙටියෙන් පැහැදිලි කරන්න.</div>
+                        <div class="sub-q-title">(ii) පෘථිවිගෝලය උණුසුම් වීම නිසා සිදුවන ප්‍රධාන පාරිසරික ගැටලු හඳුනාගන්න.</div>
+                        <div class="sub-q-title">(iii) ගෝලීය උණුසුම ඉහළ යාමට දායක වන ප්‍රධාන ස්වාභාවික වායූන් දෙකක් සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(iv) ඔබ (iii) හි සඳහන් කළ වායූන් දෙක පරිසරයට මුදාහැරීමට ක්ෂුද්‍ර ජීවීන් දායක වන ආකාරය කෙටියෙන් පැහැදිලි කරන්න.</div>
+                        <div class="sub-q-title">(v) ගෝලීය උණුසුමට සෘජුවම දායක වන කෘත්‍රිම වාෂ්පශීලී සංයෝග කාණ්ඩ දෙකක් නම් කර, ඒවායේ ව්‍යුහ අඳින්න.</div>
+                        <div class="sub-q-title">(vi) ඉහත සංයෝග කාණ්ඩ දෙක අතුරෙන් ඉහළ වායුගෝලයේ ඕසෝන් වියෝජනය උත්ප්‍රේරණයට දායක වන එක් සංයෝග කාණ්ඩයක් හඳුනාගන්න.</div>
+                        <div class="sub-q-title">(vii) කොවිඩ්-19 අධිවසංගතය හේතුවෙන් කාර්මික කටයුතු අඩාල වීම නිසා ගෝලීය පාරිසරික ප්‍රශ්න තාවකාලිකව සමනය වීම පිළිබඳව අදහස් දක්වන්න.</div>
+                    </div>
+                </div>
+
+                <!-- PART C -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(c) බහුඅවයවක රසායනය (Polymer Chemistry)</span>
+                        <span class="marks-tag">ලකුණු 50 යි</span>
+                    </div>
+                    <p>පොලිවයිනිල් ක්ලෝරයිඩ් ($\text{PVC}$), පොලීඑතිලීන් ($\text{PE}$), පොලීස්ටයිරීන් ($\text{PS}$), බේක්ලයිට්, නයිලෝන් 6,6, පොලීඑතිලීන් ටෙරෙප්තලේට් ($\text{PET}$), ගටා පර්චා ($\text{Gutta percha}$)</p>
+
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) ඉහත සඳහන් බහුඅවයවක හතරක පුනරාවර්තී ඒකක අඳින්න.</div>
+                        <div class="sub-q-title">(ii) ඉහත සඳහන් බහුඅවයවක හත (7) I. ස්වාභාවික/කෘත්‍රිම, II. ආකලන/සංඝනන ලෙස වර්ගීකරණය කරන්න.</div>
+                        <div class="sub-q-title">(iii) බේක්ලයිට් සෑදීමේදී භාවිත වන ඒක අවයවක දෙක නම් කරන්න.</div>
+                        <div class="sub-q-title">(iv) බහුඅවයවක තාපජ ගුණ අනුව වර්ගීකරණය කර, $\text{PVC}$ සහ බේක්ලයිට් අයිති කුමන වර්ගයටදැයි ලියන්න.</div>
+                        <div class="sub-q-title">(v) ඉහත ලැයිස්තුවේ බහුඅවයවක තුනක් සඳහා භාවිත එක බැගින් සඳහන් කරන්න.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2021 QUESTION -->
+            <div class="question-card" data-year="2021">
+                <div class="q-header">
+                    <div class="q-title">
+                        <span class="year-badge">2021 A/L</span>
+                        <span>ප්‍රශ්නය 10 - AL/2021(2022)/02/S-II(B, C)</span>
+                    </div>
+                    <div class="q-actions">
+                        <button class="action-btn" onclick="openModal('කර්මාන්ත/2021-al-chemistry-past-paper-16ef16-23.jpg')">🖼️ රූපය 1 බලන්න</button>
+                        <button class="action-btn" onclick="openModal('කර්මාන්ත/2021-al-chemistry-past-paper-16ef16-24.jpg')">🖼️ රූපය 2 බලන්න</button>
+                    </div>
+                </div>
+
+                <!-- PART A -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(a) කාර්මික නිස්සාරණ ගැලීම් සටහන</span>
+                        <span class="marks-tag">ලකුණු 50 යි</span>
+                    </div>
+                    <p>පහත දැක්වෙන ගැලීම් සටහන මගින්, වැදගත් මූලද්‍රව්‍ය/සංයෝග තුනක් වන $\mathbf{P}_1, \mathbf{P}_2$ සහ $\mathbf{P}_3$ හි කාර්මික නිස්සාරණය/නිෂ්පාදනය පෙන්නුම් කරයි. අවුරුදු දහස් ගණනකට පෙර අපේ මුතුන් මිත්තන් $\mathbf{P}_1$ නිෂ්පාදනය කළ බවට සාක්ෂි ඇත. $\mathbf{M}_2$ හි උත්ප්‍රේරකයක් ලෙස $\mathbf{P}_1$ භාවිත වේ. $\mathbf{P}_3$ පුපුරන ද්‍රව්‍ය නිෂ්පාදනයේදී භාවිත වේ.</p>
+
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) $\mathbf{M}_2$ සහ $\mathbf{M}_3$ යන නිෂ්පාදන ක්‍රියාප්‍රවාහ නම් කරන්න.</div>
+                        <div class="sub-q-title">(ii) $\mathbf{M}_1$ ක්‍රියාවලිය හඳුනාගෙන, එහි අපවායුවේ ප්‍රධාන සංස घटकය නම් කරන්න.</div>
+                        <div class="sub-q-title">(iii) $\mathbf{M}_1$ හි භාවිත වන $\mathbf{R}_1, \mathbf{R}_2$ සහ $\mathbf{R}_3$ යන අමුද්‍රව්‍යවල සාමාන්‍ය නම් දෙන්න.</div>
+                        <div class="sub-q-title">(iv) $\mathbf{M}_1$ ක්‍රියාවලියේදී ඔක්සිහාරකයක් ලෙස $\mathbf{R}_1$ හි කාර්යය සඳහා තුලිත රසායනික සමීකරණයක් ලියන්න.</div>
+                        <div class="sub-q-title">(v) $\mathbf{R}_4$ සහ $\mathbf{R}_5$ හඳුනාගන්න.</div>
+                        <div class="sub-q-title">(vi) $\mathbf{M}_1, \mathbf{M}_2$ සහ $\mathbf{M}_3$ ක්‍රියාවලියන්හි සිදුවන ප්‍රතික්‍රියා සඳහා තුලිත රසායනික සමීකරණ දෙන්න.</div>
+                        <div class="sub-q-title">(vii) $\mathbf{P}_1, \mathbf{P}_2$ සහ $\mathbf{P}_3$ වල ප්‍රයෝජන දෙක බැගින් දෙන්න.</div>
+                        <div class="sub-q-title">(viii) $\mathbf{M}_2$ ක්‍රියාවලිය ඉතා ඉහළ උෂ්ණත්වවලදී පහසුවෙන්ම සිදු වේ යයි සඳහන් කරන්න. ඔබේ පිළිතුර $\Delta H, \Delta S$ හා $\Delta G$ අනුසාරයෙන් පහදා දෙන්න.</div>
+                    </div>
+                </div>
+
+                <!-- PART B -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(b) ප්‍රකාශ රසායනික ධූමිකාව සහ ජල දූෂණය</span>
+                        <span class="marks-tag">ලකුණු 50 යි</span>
+                    </div>
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) ප්‍රකාශ රසායනික ධූමිකාව ඇතිවීමට අවශ්‍යවන ප්‍රධාන වායුමය රසායනික දූෂක වර්ග සහ තත්ත්වයන් සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(ii) උදෑසන සහ සවස් කාලයේ ප්‍රකාශ රසායනික ධූමිකාවේ ප්‍රබලතාව අඩු ඇයිදැයි සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(iii) ප්‍රකාශ රසායනික ධූමිකාව හේතුවෙන් පහළ වායුගෝලයේ ඕසෝන් ඇතිවන ආකාරය තුලිත රසායනික සමීකරණ ආධාරයෙන් පැහැදිලි කරන්න.</div>
+                        <div class="sub-q-title">(iv) ප්‍රකාශ රසායනික ධූමිකාවේ ප්‍රධාන ඵල හතරක් (ඕසෝන්වලට අමතරව) සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(v) ප්‍රකාශ රසායනික ධූමිකාවක් ඇති වන අවස්ථාවකදී සෑදෙන මුක්ත ඛණ්ඩක තුනක් සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(vi) විදුලි වාහන භාවිතය මගින් ප්‍රකාශ රසායනික ධූමිකාව මත ඇති වන බලපෑම සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(vii) විදුලි වාහන භාවිතයෙන් සමනය විය හැකි වෙනත් පාරිසරික ප්‍රශ්නයක් සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(viii) $\text{Na}_2\text{HPO}_4, \text{HNO}_3, \text{Pb(CH}_3\text{COO)}_2$ රැගත් නෞකාවක් මුහුදේ ගිලුණු විට ජල තත්ත්ව පරාමිතීන් මත ඇතිවන බලපෑම සඳහන් කරන්න.</div>
+                    </div>
+                </div>
+
+                <!-- PART C -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(c) ස්වාභාවික රබර් සහ ආකලන ද්‍රව්‍ය</span>
+                        <span class="marks-tag">ලකුණු 50 යි</span>
+                    </div>
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) ස්වාභාවික රබර්වල පුනරාවර්තී ඒකකය අඳින්න.</div>
+                        <div class="sub-q-title">(ii) ස්වාභාවික රබර් කිරි කැටිගැසීම වැළැක්වීම සඳහා භාවිත කළ හැකි සංයෝගයක් දෙන්න.</div>
+                        <div class="sub-q-title">(iii) ස්වාභාවික රබර් කිරි කැටි ගැසීම සඳහා භාවිත කළ හැකි සංයෝගයක් සඳහන් කර, එය ක්‍රියාකරන ආකාරය පැහැදිලි කරන්න.</div>
+                        <div class="sub-q-title">(iv) ස්වාභාවික රබර්වල 'වල්කනයිස් කිරීම' සිදු කරන්නේ කෙසේදැයි කෙටියෙන් සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(v) වල්කනයිස් කිරීමේ කාර්යක්ෂමතාව වැඩි කිරීමට යොදාගන්නා ද්‍රව්‍ය වර්ග දෙකක් සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(vi) බහු අවයවක භාණ්ඩ නිෂ්පාදනයේදී ආකලන ද්‍රව්‍ය එක් කිරීමෙන් වැඩි කරගත හැකි ගුණාංග තුනක් දෙන්න.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2022 QUESTION -->
+            <div class="question-card" data-year="2022">
+                <div class="q-header">
+                    <div class="q-title">
+                        <span class="year-badge">2022 A/L</span>
+                        <span>ප්‍රශ්නය 10 - AL/2022(2023)/02/S-II(B, C)</span>
+                    </div>
+                    <div class="q-actions">
+                        <button class="action-btn" onclick="openModal('කර්මාන්ත/2022-al-chemistry-past-paper-2fcd37-23.jpg')">🖼️ රූපය බලන්න (View Image)</button>
+                    </div>
+                </div>
+
+                <!-- PART A -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(a) ස්පර්ශ ක්‍රමයෙන් H₂SO₄ නිෂ්පාදනය (Contact Process)</span>
+                        <span class="marks-tag">ලකුණු 50 යි</span>
+                    </div>
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) යොදාගන්නා අමුද්‍රව්‍ය තුන සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(ii) සිදුවන ප්‍රතික්‍රියා සඳහා තුලිත රසායනික සමීකරණ ලියන්න. නිසි තත්ත්වයන් අදාළ පරිදි සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(iii) ස්පර්ශ ක්‍රමයේ කාර්යක්ෂමතාව වැඩි කිරීමට ගෙන ඇති උපක්‍රමමාර්ග දෙකක් සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(iv) ස්පර්ශ ක්‍රමයේ ප්‍රශස්ත තත්ත්ව නිර්ණය කිරීමේදී භාවිතවන මූලධර්ම දෙකක් සඳහන් කොට, කෙටියෙන් පහදන්න.</div>
+                        <div class="sub-q-title">(v) සල්ෆියුරික් අම්ලය අමුද්‍රව්‍යයක් ලෙස භාවිත කරන කර්මාන්ත දෙකක් නම් කරන්න.</div>
+                    </div>
+                </div>
+
+                <!-- PART B -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(b) වායුමය දූෂක සහ ගෝලීය පාරිසරික ගැටලු</span>
+                        <span class="marks-tag">ලකුණු 50 යි</span>
+                    </div>
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) ගෝලීය උණුසුම ඉහළ යාමට සෘජුවම දායකවන හැලජන් අඩංගු නොවන C සංයෝග දෙකක් සහ N සංයෝගයක් නම් කර, ඔක්සිකරණ අංක සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(ii) එම සංයෝග මිනිස් ක්‍රියාකාරකම් මගින් වායුගෝලයට එක්වන ආකාරය සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(iii) එම සංයෝග ගෝලීය උණුසුම ඉහළ යාමට දායකවන ආකාරය පැහැදිලි කරන්න.</div>
+                        <div class="sub-q-title">(iv) ප්‍රකාශ රසායනික ධූමිකාවට සෘජුවම දායකවන නයිට්‍රජන් සංයෝග දෙකක් N හි ඔක්සිකරණ අංක සමග නම් කරන්න.</div>
+                        <div class="sub-q-title">(v) පරිවර්තී ගෝලයේ ඕසෝන් සෑදෙන ආකාරය තුලිත රසායනික සමීකරණ මගින් ලියා දක්වන්න.</div>
+                        <div class="sub-q-title">(vi) පරිවර්තී ගෝලයේ ඕසෝන් මට්ටම දහවල් කාලයේ (afternoon) උපරිමයකට ළඟ වන්නේ මන්දැයි පැහැදිලි කරන්න.</div>
+                        <div class="sub-q-title">(vii) N සහ S ඔක්සයිඩ ජල ප්‍රභවවල ද්‍රාව්‍ය වීම හේතුවෙන් බලපෑමට ලක්වෙන ජල තත්ත්ව පරාමිතීන් තුනක් සඳහන් කරන්න.</div>
+                    </div>
+                </div>
+
+                <!-- PART C -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(c) ශාක ප්‍රභව ආශ්‍රිත රසායනික නිෂ්පාදන</span>
+                        <span class="marks-tag">ලකුණු 50 යි</span>
+                    </div>
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) මීරා පැසවීම මගින් පොල් රා හි එතනෝල් නිපදවන විට සිදුවන රසායනික වෙනස්කම් දැක්වීමට අදාළ තුලිත සමීකරණ දෙන්න.</div>
+                        <div class="sub-q-title">(ii) ජෛව ඩීසල් නිෂ්පාදනයේදී ශාක තෙල්වලින් නිදහස් මේද අම්ල ඉවත් කිරීමට අවශ්‍ය වන්නේ මන්දැයි පැහැදිලි කරන්න.</div>
+                        <div class="sub-q-title">(iii) හුමාල ආසවනය මගින් සගන්ධ තෙල් නිස්සාරණය, සංශුද්ධ ජලය සහ තෙල්වල තාපාංක වලට වඩා අඩු උෂ්ණත්වයකදී කළ හැකි වන්නේ මන්දැයි කෙටියෙන් පැහැදිලි කරන්න.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2023 QUESTION -->
+            <div class="question-card" data-year="2023">
+                <div class="q-header">
+                    <div class="q-title">
+                        <span class="year-badge">2023 A/L</span>
+                        <span>ප්‍රශ්නය 10 - AL/2023(2024)/02/S-II(B, C)</span>
+                    </div>
+                    <div class="q-actions">
+                        <button class="action-btn" onclick="openModal('කර්මාන්ත/2023-al-chemistry-past-paper-c21227-23.jpg')">🖼️ රූපය බලන්න (View Image)</button>
+                    </div>
+                </div>
+
+                <!-- PART A -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(a) ඩව් ක්‍රමයෙන් Mg නිස්සාරණය</span>
+                        <span class="marks-tag">ලකුණු 50 යි</span>
+                    </div>
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) භාවිත කරන අමුද්‍රව්‍ය සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(ii) ඩව් ක්‍රමයේදී සිදුවන අනුපිළිවෙල අනුව තුලිත රසායනික සමීකරණ/අර්ධ ප්‍රතික්‍රියා දෙන්න.</div>
+                        <div class="sub-q-title">(iii) මැග්නීසියම්වල කාර්මික භාවිත දෙකක් දෙන්න.</div>
+                        <div class="sub-q-title">(iv) ඩව් ක්‍රමය පරිසරය මත අයහපත් ලෙස බලපාන ආකාර දෙකක් දෙන්න.</div>
+                    </div>
+                </div>
+
+                <!-- PART B -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(b) වායුගෝලීය දූෂක සහ CFC/HCFC සංයෝග</span>
+                        <span class="marks-tag">ලකුණු 50 යි</span>
+                    </div>
+                    <p>$$\text{CH}_4, \text{CO}_2, \text{NO}, \text{NO}_2, \text{N}_2\text{O}, \text{SO}_2, \text{SO}_3, \text{CH}_3\text{CH}_2\text{CH}_2\text{CH}_2\text{CH}_3, \text{CCl}_3\text{F}\ (\text{CFC-11}), \text{CCl}_2\text{F}_2\ (\text{CFC-12}), \text{CHClF}_2\ (\text{HCFC-22})$$</p>
+
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) වායුගෝලයේ ඕසෝන් මට්ටම ඉහළ යාමට සෘජුව දායකවන දූෂකය හඳුනාගන්න.</div>
+                        <div class="sub-q-title">(ii) එම දූෂකය මගින් ඕසෝන් මට්ටම ඉහළ යන ආකාරය තුලිත සමීකරණ යොදා පැහැදිලි කරන්න.</div>
+                        <div class="sub-q-title">(iii) ඉහළ වායුගෝලයේ ඕසෝන් මට්ටම පහළ යාමට දායක වන දූෂක දෙකක් හඳුනාගන්න.</div>
+                        <div class="sub-q-title">(iv) එම දූෂකයක් ඕසෝන් මට්ටම පහළ දැමීමට දායකවන ආකාරය තුලිත සමීකරණ යොදා පැහැදිලි කරන්න.</div>
+                        <div class="sub-q-title">(v) ප්‍රකාශ රසායනික ධූමිකාවට හේතුවන දූෂක දෙකක් හඳුනාගන්න.</div>
+                        <div class="sub-q-title">(vi) අධෝරක්ත කිරණ උරා ගත හැකි හා වායුගෝලයේ දිගු කාලයක් ස්ථායිව පවතින දූෂක හතරක් හඳුනාගන්න.</div>
+                        <div class="sub-q-title">(vii) ඉහත දූෂකවල හැසිරීම විස්තර කිරීමට භාවිත වන පොදු නම කුමක් ද?</div>
+                        <div class="sub-q-title">(viii) ජලයේ ද්‍රවණය වූ විට ජල තත්ත්ව පරාමිතීවල වෙනසක් ඇති කිරීමට දායක වන දූෂක දෙකක් හඳුනාගන්න.</div>
+                    </div>
+                </div>
+
+                <!-- PART C -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(c) සංඝනන බහුඅවයවීකරණ ප්‍රතික්‍රියා</span>
+                        <span class="marks-tag">ලකුණු 50 යි</span>
+                    </div>
+                    <p><strong>A කාණ්ඩය:</strong> $\text{Cl-C(=O)-(CH}_2)_n\text{-C(=O)-Cl}$, $\text{HO-C(=O)-(CH}_2)_n\text{-C(=O)-OH}$</p>
+                    <p><strong>B කාණ්ඩය:</strong> $\text{HO-(CH}_2)_n\text{-OH}$, $\text{H}_2\text{N-(CH}_2)_n\text{-NH}_2$</p>
+
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) බහුඅවයවීකරණයේදී ආම්ලික අණුවක් නිදහස් කරන ඒකඅවයවක යුගලය ලියන්න.</div>
+                        <div class="sub-q-title">(ii) බහුඅවයවීකරණයේදී උදාසීන අණුවක් නිදහස් කරන ඒකඅවයවක යුගලය ලියන්න.</div>
+                        <div class="sub-q-title">(iii) $[-\text{C(=O)-(CH}_2)_n\text{-C(=O)-N(H)-(CH}_2)_n\text{-N(H)-}]$ පුනරාවර්තන ඒකකයෙහි මවුලික ස්කන්ධය $226\text{ g mol}^{-1}$ වේ. එක් පුනරාවර්තන ඒකකයක ඇති $-\text{CH}_2-$ කාණ්ඩ සංඛ්‍යාව ගණනය කරන්න.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2024 QUESTION -->
+            <div class="question-card" data-year="2024">
+                <div class="q-header">
+                    <div class="q-title">
+                        <span class="year-badge">2024 A/L</span>
+                        <span>ප්‍රශ්නය 10 - AL/2024/02/S-II(B, C)</span>
+                    </div>
+                    <div class="q-actions">
+                        <button class="action-btn" onclick="openModal('කර්මාන්ත/2024-al-chemistry-past-paper-60e60a-24.jpg')">🖼️ රූපය 1 බලන්න</button>
+                        <button class="action-btn" onclick="openModal('කර්මාන්ත/2024-al-chemistry-past-paper-60e60a-25.jpg')">🖼️ රූපය 2 බලන්න</button>
+                    </div>
+                </div>
+
+                <!-- PART A -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(a) සොල්වේ ක්‍රියාවලිය (Solvay Process for Na₂CO₃)</span>
+                        <span class="marks-tag">ලකුණු 50 යි</span>
+                    </div>
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) සොල්වේ ක්‍රියාවලියේ ප්‍රධාන ඵලය කුමක් ද?</div>
+                        <div class="sub-q-title">(ii) සොල්වේ ක්‍රියාවලියේ ප්‍රධාන අතුරුඵලය කුමක් ද?</div>
+                        <div class="sub-q-title">(iii) සොල්වේ ක්‍රියාවලියේ යොදාගන්නා අමුද්‍රව්‍යයන් (ආරම්භක ද්‍රව්‍යයන්) මොනවාද?</div>
+                        <div class="sub-q-title">(iv) ඉහත අමුද්‍රව්‍ය අතුරෙන් කුමන අමුද්‍රව්‍යය වැය නොවී, නැවත නැවතත් ප්‍රතිචක්‍රීකරණය කෙරෙන්නේද?</div>
+                        <div class="sub-q-title">(v) අමුද්‍රව්‍ය සච්ඡිද්‍ර මැටි තහඩුවලින් සමන්විත අටව්වක් තුළ මිශ්‍ර කරන සොල්වේ ක්‍රියාවලියේ පළමු පියවර හඳුනාගෙන, එය පහළ උෂ්ණත්වයකදී සිදු කරන්නේ මන්දැයි පැහැදිලි කරන්න.</div>
+                        <div class="sub-q-title">(vi) සොල්වේ ක්‍රියාවලියේ ප්‍රධාන ඵලයේ භාවිත තුනක් දෙන්න.</div>
+                        <div class="sub-q-title">(vii) සොල්වේ ක්‍රියාවලියේ ආර්ථික ලාභදායිත්වය සඳහා දායක වන හේතු තුනක් දෙන්න.</div>
+                    </div>
+                </div>
+
+                <!-- PART B -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(b) කර්මාන්ත සහ ප්‍රවාහනය නිසා ඇතිවන පාරිසරික බලපෑම්</span>
+                        <span class="marks-tag">ලකුණු 50 යි</span>
+                    </div>
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) කෘෂිකර්මය ගෝලීය උණුසුමට දායක වේ.</div>
+                        <div class="sub-q-title">(ii) යකඩ නිස්සාරණය ගෝලීය උණුසුමට දායක වේ.</div>
+                        <div class="sub-q-title">(iii) ප්‍රවාහනය ප්‍රකාශ රසායනික ධූමිකාවට දායක වේ.</div>
+                        <p style="padding-left:15px; color:var(--accent-emerald); font-weight:600;">ඉහත සඳහන් එක් එක් ප්‍රකාශයේ දී ඇති පාරිසරික ආවරණවලට වගකිව යුතු රසායනික විශේෂ සෑදෙන්නේ කෙසේදැයි දක්වන්න.</p>
+                    </div>
+                </div>
+
+                <!-- PART C -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(c) විනාකිරි නිෂ්පාදනය සහ සගන්ධ තෙල් නිස්සාරණය</span>
+                        <span class="marks-tag">ලකුණු 50 යි</span>
+                    </div>
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) විනාකිරි නිෂ්පාදනය:</div>
+                        <p style="padding-left:15px;">I. ස්වාභාවික විනාකිරි නිෂ්පාදනයේදී භාවිත කරන ක්‍රියාවලිය සඳහන් කරන්න.</p>
+                        <p style="padding-left:15px;">II. ස්වාභාවික විනාකිරිවල අඩංගු ක්‍රියාකාරී රසායනික සංස घटकයේ නම ලියන්න.</p>
+                        <p style="padding-left:15px;">III. ප්‍රමාණාත්මකව විශ්ලේෂණය කිරීමේදී යොදාගන්නා අනුමාපකය සහ දර්ශකය නම් කරන්න.</p>
+                        <p style="padding-left:15px;">IV. ස්වාභාවික සහ කෘත්‍රිම විනාකිරිවල සංයුති අතර වෙනස සඳහන් කරන්න.</p>
+                        
+                        <div class="sub-q-title" style="margin-top:10px;">(ii) සගන්ධ තෙල් නිස්සාරණය:</div>
+                        <p style="padding-left:15px;">I. සගන්ධ තෙල් නිස්සාරණයට භාවිත කළ හැකි ක්‍රම තුනක් නම් කරන්න.</p>
+                        <p style="padding-left:15px;">II. ඩෝල්ටන්ගේ ආංශික පීඩන නියමය මත පදනම් වූ ක්‍රමය කුමක්දැයි සඳහන් කරන්න.</p>
+                        <p style="padding-left:15px;">III. පහත තෙල්වල අඩංගු ප්‍රධාන සංයෝගය නම් කරන්න: • පැඟිරි තෙල් (Citronella oil) | • කුරුඳු මුල් තෙල් | • කුරුඳු පත්‍ර තෙල්</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2025 QUESTION -->
+            <div class="question-card" data-year="2025">
+                <div class="q-header">
+                    <div class="q-title">
+                        <span class="year-badge">2025 A/L</span>
+                        <span>ප්‍රශ්නය 10 - AL/2025/02/S-II(B, C)</span>
+                    </div>
+                    <div class="q-actions">
+                        <button class="action-btn" onclick="openModal('කර්මාන්ත/2025-al-chemistry-past-paper-1cc92d-23.jpg')">🖼️ රූපය 1 බලන්න</button>
+                        <button class="action-btn" onclick="openModal('කර්මාන්ත/2025-al-chemistry-past-paper-1cc92d-24.jpg')">🖼️ රූපය 2 බලන්න</button>
+                    </div>
+                </div>
+
+                <!-- PART A -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(a) රූටයිල් මගින් TiO₂ කාර්මික නිෂ්පාදනය</span>
+                        <span class="marks-tag">ලකුණු 50 යි</span>
+                    </div>
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) රූටයිල් මගින් $\text{TiO}_2$ නිපදවන ක්‍රියාවලිය නම් කරන්න.</div>
+                        <div class="sub-q-title">(ii) ඉහත ක්‍රියාවලියට අවශ්‍ය වන අමුද්‍රව්‍ය (රූටයිල් හැර) නම් කරන්න.</div>
+                        <div class="sub-q-title">(iii) ඉහත ක්‍රියාවලිය හා සම්බන්ධ ප්‍රධාන පියවර දෙක නම් කරන්න.</div>
+                        <div class="sub-q-title">(iv) ඉහත එක් එක් පියවර යටතේ සිදුවන ප්‍රතික්‍රියා සඳහා තුලිත රසායනික සමීකරණ දෙන්න.</div>
+                        <div class="sub-q-title">(v) ඉහත ක්‍රියාවලිය ගෝලීය උණුසුම ඉහළ යාමට දායක වන්නේ කෙසේදැයි පැහැදිලි කරන්න.</div>
+                    </div>
+                </div>
+
+                <!-- PART B -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(b) පරිසර දූෂක සහ ගෝලීය වායුගෝලීය ගැටලු</span>
+                        <span class="marks-tag">ලකුණු 50 යි</span>
+                    </div>
+                    <p>$$\text{NO}, \text{NO}_2, \text{SO}_2, \text{CH}_4, \text{CF}_2\text{Cl}_2, \text{CF}_2\text{HCl}$$</p>
+
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) $\text{NO}$ නිදහස් කරනු ලබන ස්වාභාවික ක්‍රියාවලි හා මිනිස් ක්‍රියාකාරකම් දෙක බැගින් සඳහන් කරන්න.</div>
+                        <div class="sub-q-title">(ii) අම්ල වැස්ස, ගෝලීය උණුසුම ඉහළ යාම, ඕසෝන් වියන හායනය සහ ප්‍රකාශ රසායනික ධූමිකාව යන සංසිද්ධි විස්තර කර දායක වන වායු දෙක බැගින් තෝරන්න.</div>
+                        <div class="sub-q-title">(iii) ඕසෝන් වියන ආරක්ෂා කරගැනීමට $\text{CF}_2\text{Cl}_2$ වලට විකල්පයක් ලෙස $\text{CF}_2\text{HCl}$ හඳුන්වාදෙන ලද්දේ මන්දැයි පැහැදිලි කරන්න.</div>
+                        <div class="sub-q-title">(iv) සල්ෆර් අඩංගු ගල් අඟුරු ඉන්ධනයක් ලෙස භාවිත කරන කාර්මික කලාපයක් ආශ්‍රිත ජලාශවල මත්ස්‍යයන් මියයාමේ පාරිසරික ගැටලුව පාලනය කිරීමට සුදුසු ක්‍රමයක් යෝජනා කරන්න.</div>
+                    </div>
+                </div>
+
+                <!-- PART C -->
+                <div class="part-block">
+                    <div class="part-header">
+                        <span>(c) බහුඅවයවක, රබර් සහ ජෛව ඩීසල් ගණනය</span>
+                        <span class="marks-tag">ලකුණු 50 යි</span>
+                    </div>
+                    <div class="sub-q">
+                        <div class="sub-q-title">(i) I. බහුඅවයවීකරණ ක්‍රියාවලියේදී සිදුවන ප්‍රතික්‍රියා වර්ගය අනුව බහුඅවයවකවල වර්ගීකරණය දෙන්න.</div>
+                        <p style="padding-left:15px;">II. ඉහත සඳහන් කළ එක් එක් බහුඅවයවක වර්ගය සඳහා ව්‍යුහ දෙක බැගින් අඳින්න.</p>
+                        <div class="sub-q-title">(ii) I. ස්වාභාවික රබර්වල පුනරාවර්තී ඒකකයේ ව්‍යුහය අඳින්න.</div>
+                        <p style="padding-left:15px;">II. ස්වාභාවික රබර්හි ප්‍රත්‍යස්ථ ගුණය වෙනස් කිරීමට යොදාගන්නා ක්‍රියාවලිය නම් කර එය සඳහා යොදාගන්නා ද්‍රව්‍යයේ නම ලියන්න.</p>
+                        <div class="sub-q-title">(iii) I. ට්‍රයිග්ලිසරයිඩයක් සහ මෙතනෝල් භාවිත කරමින් ජෛව ඩීසල් සංස්ලේෂණය කිරීම පෙන්නුම් කිරීම සඳහා තුලිත රසායනික සමීකරණයක් දෙන්න.</div>
+                        <p style="padding-left:15px;">II. ජෛව ඩීසල් නිෂ්පාදනය සඳහා යොදාගන්නා ප්‍රතික්‍රියා වර්ගයට දී ඇති නම ලියන්න.</p>
+                        <p style="padding-left:15px;">III. $\text{CH}_3(\text{CH}_2)_{12}\text{COOH}$ හි ට්‍රයිග්ලිසරයිඩයේ $7.22\text{ g}$ කින් නිපදවෙන ජෛව ඩීසල්වල ස්කන්ධය ගණනය කරන්න. ($\text{H} = 1, \text{C} = 12, \text{O} = 16$)</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Image Modal Viewer -->
+    <div id="imgModal" class="modal">
+        <span class="close-modal" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImg">
+    </div>
+
+    <footer>
+        <p>G.C.E. Advanced Level Chemistry Past Papers Collection (2018 - 2025) | White Theme & Responsive</p>
+    </footer>
+
+    <script>
+        function filterYear(year, element) {
+            document.querySelectorAll('.year-tab').forEach(tab => tab.classList.remove('active'));
+            element.classList.add('active');
+
+            const cards = document.querySelectorAll('.question-card');
+            cards.forEach(card => {
+                if (year === 'all' || card.getAttribute('data-year') === year) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        function filterQuestions() {
+            const query = document.getElementById('searchInput').value.toLowerCase();
+            const cards = document.querySelectorAll('.question-card');
+
+            cards.forEach(card => {
+                const text = card.innerText.toLowerCase();
+                if (text.includes(query)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        function openModal(imgSrc) {
+            document.getElementById('modalImg').src = imgSrc;
+            document.getElementById('imgModal').style.display = 'flex';
+        }
+
+        function closeModal() {
+            document.getElementById('modalImg').src = '';
+            document.getElementById('imgModal').style.display = 'none';
+        }
+    </script>
+</body>
+</html>
